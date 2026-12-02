@@ -1,0 +1,161 @@
+sku,name,category,unit,list_price,stock
+MED-1001,"Nitrile exam gloves powder-free, size S, box of 100",Gloves,box,9.80,12
+MED-1002,"Vinyl exam gloves powder-free, size S, box of 100",Gloves,box,6.40,2000
+MED-1003,"Isolation gown AAMI level 2, size S, case of 50",Apparel,case,64.00,12
+MED-1004,"Nitrile exam gloves powder-free, size M, box of 100",Gloves,box,9.80,1200
+MED-1005,"Vinyl exam gloves powder-free, size M, box of 100",Gloves,box,6.40,500
+MED-1006,"Isolation gown AAMI level 2, size M, case of 50",Apparel,case,64.00,90
+MED-1007,"Nitrile exam gloves powder-free, size L, box of 100",Gloves,box,9.80,120
+MED-1008,"Vinyl exam gloves powder-free, size L, box of 100",Gloves,box,6.40,40
+MED-1009,"Isolation gown AAMI level 2, size L, case of 50",Apparel,case,64.00,40
+MED-1010,"Nitrile exam gloves powder-free, size XL, box of 100",Gloves,box,9.80,120
+MED-1011,"Vinyl exam gloves powder-free, size XL, box of 100",Gloves,box,6.40,350
+MED-1012,"Isolation gown AAMI level 2, size XL, case of 50",Apparel,case,64.00,120
+MED-1013,"Syringe 1 mL luer lock, sterile, box of 100",Syringes,box,11.90,350
+MED-1014,"Syringe 3 mL luer lock, sterile, box of 100",Syringes,box,13.70,2000
+MED-1015,"Syringe 5 mL luer lock, sterile, box of 100",Syringes,box,15.50,90
+MED-1016,"Syringe 10 mL luer lock, sterile, box of 100",Syringes,box,20.00,120
+MED-1017,"Syringe 20 mL luer lock, sterile, box of 100",Syringes,box,29.00,800
+MED-1018,"Hypodermic needle 18G x 1"", box of 100",Needles,box,10.90,60
+MED-1019,"Hypodermic needle 20G x 1"", box of 100",Needles,box,10.50,800
+MED-1020,"Hypodermic needle 21G x 1"", box of 100",Needles,box,10.30,90
+MED-1021,"Hypodermic needle 22G x 1"", box of 100",Needles,box,10.10,800
+MED-1022,"Hypodermic needle 23G x 1"", box of 100",Needles,box,9.90,350
+MED-1023,"Hypodermic needle 25G x 1"", box of 100",Needles,box,9.50,24
+MED-1024,"Hypodermic needle 27G x 1"", box of 100",Needles,box,9.10,60
+MED-1025,"Hypodermic needle 30G x 1"", box of 100",Needles,box,8.50,90
+MED-1026,"Gauze sponge 2x2 8-ply sterile, box of 50",Wound care,box,6.00,24
+MED-1027,"Gauze sponge 2x2 12-ply non-sterile, pack of 200",Wound care,pack,7.50,60
+MED-1028,"Gauze sponge 3x3 8-ply sterile, box of 50",Wound care,box,8.40,12
+MED-1029,"Gauze sponge 3x3 12-ply non-sterile, pack of 200",Wound care,pack,10.50,1200
+MED-1030,"Gauze sponge 4x4 8-ply sterile, box of 50",Wound care,box,11.40,12
+MED-1031,"Gauze sponge 4x4 12-ply non-sterile, pack of 200",Wound care,pack,14.25,0
+MED-1032,"Procedure face mask ASTM level 1, box of 50",Masks,box,8.20,2000
+MED-1033,"Procedure face mask ASTM level 2, box of 50",Masks,box,10.40,0
+MED-1034,"Procedure face mask ASTM level 3, box of 50",Masks,box,12.60,40
+MED-1035,"N95 respirator NIOSH approved, box of 20",Masks,box,24.00,1200
+MED-1036,"Alcohol prep pads medium, box of 200",Wound care,box,4.20,90
+MED-1037,"Adhesive bandages 1"" x 3"", box of 100",Wound care,box,5.90,12
+MED-1038,"Digital thermometer oral, each",Diagnostics,each,7.90,2000
+MED-1039,"Blood pressure cuff adult, reusable",Diagnostics,each,18.50,1200
+MED-1040,"Blood pressure cuff child, reusable",Diagnostics,each,17.90,0
+MED-1041,"Specimen cup 4 oz sterile, case of 100",Lab,case,21.00,350
+MED-1042,"Tongue depressor wood, box of 500",Exam room,box,8.40,120
+MED-1043,"Exam table paper 21"" x 225', case of 12",Exam room,case,54.00,1200
+MED-1044,"Sharps container 1 qt, red",Waste,each,4.60,1200
+MED-1045,"Foley catheter 8Fr 2-way latex, each",Urology,each,3.54,40
+MED-1046,"Foley catheter 10Fr 2-way latex, each",Urology,each,3.70,2000
+MED-1047,"Foley catheter 12Fr 2-way latex, each",Urology,each,3.86,350
+MED-1048,"Foley catheter 14Fr 2-way latex, each",Urology,each,4.02,800
+MED-1049,"Foley catheter 16Fr 2-way latex, each",Urology,each,4.18,200
+MED-1050,"Foley catheter 18Fr 2-way latex, each",Urology,each,4.34,0
+MED-1051,"IV administration set 10 drops/mL, case of 50",Infusion,case,105.00,500
+MED-1052,"IV administration set 15 drops/mL, case of 50",Infusion,case,115.00,40
+MED-1053,"IV administration set 20 drops/mL, case of 50",Infusion,case,125.00,0
+MED-1054,"Elastic bandage 2 inch x 5 yd, box of 10",Wound care,box,8.20,200
+MED-1055,"Elastic bandage 3 inch x 5 yd, box of 10",Wound care,box,9.80,60
+MED-1056,"Elastic bandage 4 inch x 5 yd, box of 10",Wound care,box,11.40,0
+MED-1057,"Elastic bandage 6 inch x 5 yd, box of 10",Wound care,box,14.60,500
+MED-1058,"IV catheter 18G safety, box of 50",Infusion,box,57.00,350
+MED-1059,"IV catheter 20G safety, box of 50",Infusion,box,52.00,24
+MED-1060,"IV catheter 22G safety, box of 50",Infusion,box,47.00,120
+MED-1061,"IV catheter 24G safety, box of 50",Infusion,box,42.00,24
+MED-1062,"Stethoscope dual head, adult",Diagnostics,each,14.90,1200
+MED-1063,Pulse oximeter fingertip,Diagnostics,each,16.50,1200
+MED-1064,"Hand sanitizer gel 16 oz, case of 12",Hygiene,case,39.00,800
+MED-1065,"Disinfecting wipes canister 160 ct, case of 12",Hygiene,case,58.00,0
+MED-1066,"Cotton tipped applicators 6 inch, box of 1000",Exam room,box,9.50,350
+MED-1067,"Ice pack instant, case of 24",First aid,case,22.00,2000
+MED-1068,"Nitrile exam gloves powder-free, size S, box of 100 — bulk pack x2",Gloves,pack,19.13,24
+MED-1069,"Vinyl exam gloves powder-free, size S, box of 100 — bulk pack x2",Gloves,pack,12.49,120
+MED-1070,"Isolation gown AAMI level 2, size S, case of 50 — bulk pack x2",Apparel,pack,124.93,12
+MED-1071,"Nitrile exam gloves powder-free, size M, box of 100 — bulk pack x2",Gloves,pack,19.13,2000
+MED-1072,"Vinyl exam gloves powder-free, size M, box of 100 — bulk pack x2",Gloves,pack,12.49,40
+MED-1073,"Isolation gown AAMI level 2, size M, case of 50 — bulk pack x2",Apparel,pack,124.93,350
+MED-1074,"Nitrile exam gloves powder-free, size L, box of 100 — bulk pack x2",Gloves,pack,19.13,90
+MED-1075,"Vinyl exam gloves powder-free, size L, box of 100 — bulk pack x2",Gloves,pack,12.49,90
+MED-1076,"Isolation gown AAMI level 2, size L, case of 50 — bulk pack x2",Apparel,pack,124.93,24
+MED-1077,"Nitrile exam gloves powder-free, size XL, box of 100 — bulk pack x2",Gloves,pack,19.13,24
+MED-1078,"Vinyl exam gloves powder-free, size XL, box of 100 — bulk pack x2",Gloves,pack,12.49,200
+MED-1079,"Isolation gown AAMI level 2, size XL, case of 50 — bulk pack x2",Apparel,pack,124.93,1200
+MED-1080,"Syringe 1 mL luer lock, sterile, box of 100 — bulk pack x2",Syringes,pack,23.23,60
+MED-1081,"Syringe 3 mL luer lock, sterile, box of 100 — bulk pack x2",Syringes,pack,26.74,24
+MED-1082,"Syringe 5 mL luer lock, sterile, box of 100 — bulk pack x2",Syringes,pack,30.26,200
+MED-1083,"Syringe 10 mL luer lock, sterile, box of 100 — bulk pack x2",Syringes,pack,39.04,500
+MED-1084,"Syringe 20 mL luer lock, sterile, box of 100 — bulk pack x2",Syringes,pack,56.61,2000
+MED-1085,"Hypodermic needle 18G x 1"", box of 100 — bulk pack x2",Needles,pack,21.28,800
+MED-1086,"Hypodermic needle 20G x 1"", box of 100 — bulk pack x2",Needles,pack,20.50,800
+MED-1087,"Hypodermic needle 21G x 1"", box of 100 — bulk pack x2",Needles,pack,20.11,500
+MED-1088,"Hypodermic needle 22G x 1"", box of 100 — bulk pack x2",Needles,pack,19.72,2000
+MED-1089,"Hypodermic needle 23G x 1"", box of 100 — bulk pack x2",Needles,pack,19.32,500
+MED-1090,"Hypodermic needle 25G x 1"", box of 100 — bulk pack x2",Needles,pack,18.54,24
+MED-1091,"Hypodermic needle 27G x 1"", box of 100 — bulk pack x2",Needles,pack,17.76,1200
+MED-1092,"Hypodermic needle 30G x 1"", box of 100 — bulk pack x2",Needles,pack,16.59,12
+MED-1093,"Gauze sponge 2x2 8-ply sterile, box of 50 — bulk pack x2",Wound care,pack,11.71,350
+MED-1094,"Gauze sponge 2x2 12-ply non-sterile, pack of 200 — bulk pack x2",Wound care,pack,14.64,0
+MED-1095,"Gauze sponge 3x3 8-ply sterile, box of 50 — bulk pack x2",Wound care,pack,16.40,60
+MED-1096,"Gauze sponge 3x3 12-ply non-sterile, pack of 200 — bulk pack x2",Wound care,pack,20.50,60
+MED-1097,"Gauze sponge 4x4 8-ply sterile, box of 50 — bulk pack x2",Wound care,pack,22.25,60
+MED-1098,"Gauze sponge 4x4 12-ply non-sterile, pack of 200 — bulk pack x2",Wound care,pack,27.82,800
+MED-1099,"Procedure face mask ASTM level 1, box of 50 — bulk pack x2",Masks,pack,16.01,40
+MED-1100,"Procedure face mask ASTM level 2, box of 50 — bulk pack x2",Masks,pack,20.30,24
+MED-1101,"Procedure face mask ASTM level 3, box of 50 — bulk pack x2",Masks,pack,24.60,1200
+MED-1102,"N95 respirator NIOSH approved, box of 20 — bulk pack x2",Masks,pack,46.85,1200
+MED-1103,"Alcohol prep pads medium, box of 200 — bulk pack x2",Wound care,pack,8.20,350
+MED-1104,"Adhesive bandages 1"" x 3"", box of 100 — bulk pack x2",Wound care,pack,11.52,120
+MED-1105,"Digital thermometer oral, each — bulk pack x2",Diagnostics,pack,15.42,200
+MED-1106,"Blood pressure cuff adult, reusable — bulk pack x2",Diagnostics,pack,36.11,2000
+MED-1107,"Blood pressure cuff child, reusable — bulk pack x2",Diagnostics,pack,34.94,350
+MED-1108,"Specimen cup 4 oz sterile, case of 100 — bulk pack x2",Lab,pack,40.99,350
+MED-1109,"Tongue depressor wood, box of 500 — bulk pack x2",Exam room,pack,16.40,200
+MED-1110,"Exam table paper 21"" x 225', case of 12 — bulk pack x2",Exam room,pack,105.41,90
+MED-1111,"Sharps container 1 qt, red — bulk pack x2",Waste,pack,8.98,500
+MED-1112,"Foley catheter 8Fr 2-way latex, each — bulk pack x2",Urology,pack,6.91,90
+MED-1113,"Foley catheter 10Fr 2-way latex, each — bulk pack x2",Urology,pack,7.22,1200
+MED-1114,"Foley catheter 12Fr 2-way latex, each — bulk pack x2",Urology,pack,7.53,500
+MED-1115,"Foley catheter 14Fr 2-way latex, each — bulk pack x2",Urology,pack,7.85,40
+MED-1116,"Foley catheter 16Fr 2-way latex, each — bulk pack x2",Urology,pack,8.16,60
+MED-1117,"Foley catheter 18Fr 2-way latex, each — bulk pack x2",Urology,pack,8.47,12
+MED-1118,"IV administration set 10 drops/mL, case of 50 — bulk pack x2",Infusion,pack,204.96,200
+MED-1119,"IV administration set 15 drops/mL, case of 50 — bulk pack x2",Infusion,pack,224.48,120
+MED-1120,"IV administration set 20 drops/mL, case of 50 — bulk pack x2",Infusion,pack,244.00,90
+MED-1121,"Elastic bandage 2 inch x 5 yd, box of 10 — bulk pack x2",Wound care,pack,16.01,350
+MED-1122,"Elastic bandage 3 inch x 5 yd, box of 10 — bulk pack x2",Wound care,pack,19.13,24
+MED-1123,"Elastic bandage 4 inch x 5 yd, box of 10 — bulk pack x2",Wound care,pack,22.25,120
+MED-1124,"Elastic bandage 6 inch x 5 yd, box of 10 — bulk pack x2",Wound care,pack,28.50,60
+MED-1125,"IV catheter 18G safety, box of 50 — bulk pack x2",Infusion,pack,111.26,200
+MED-1126,"IV catheter 20G safety, box of 50 — bulk pack x2",Infusion,pack,101.50,800
+MED-1127,"IV catheter 22G safety, box of 50 — bulk pack x2",Infusion,pack,91.74,120
+MED-1128,"IV catheter 24G safety, box of 50 — bulk pack x2",Infusion,pack,81.98,1200
+MED-1129,"Stethoscope dual head, adult — bulk pack x2",Diagnostics,pack,29.08,24
+MED-1130,Pulse oximeter fingertip — bulk pack x2,Diagnostics,pack,32.21,90
+MED-1131,"Hand sanitizer gel 16 oz, case of 12 — bulk pack x2",Hygiene,pack,76.13,40
+MED-1132,"Disinfecting wipes canister 160 ct, case of 12 — bulk pack x2",Hygiene,pack,113.22,12
+MED-1133,"Cotton tipped applicators 6 inch, box of 1000 — bulk pack x2",Exam room,pack,18.54,2000
+MED-1134,"Ice pack instant, case of 24 — bulk pack x2",First aid,pack,42.94,800
+MED-1135,"Nitrile exam gloves powder-free, size S, box of 100 — bulk pack x4",Gloves,pack,37.32,40
+MED-1136,"Vinyl exam gloves powder-free, size S, box of 100 — bulk pack x4",Gloves,pack,24.37,24
+MED-1137,"Isolation gown AAMI level 2, size S, case of 50 — bulk pack x4",Apparel,pack,243.71,40
+MED-1138,"Nitrile exam gloves powder-free, size M, box of 100 — bulk pack x4",Gloves,pack,37.32,60
+MED-1139,"Vinyl exam gloves powder-free, size M, box of 100 — bulk pack x4",Gloves,pack,24.37,12
+MED-1140,"Isolation gown AAMI level 2, size M, case of 50 — bulk pack x4",Apparel,pack,243.71,800
+MED-1141,"Nitrile exam gloves powder-free, size L, box of 100 — bulk pack x4",Gloves,pack,37.32,24
+MED-1142,"Vinyl exam gloves powder-free, size L, box of 100 — bulk pack x4",Gloves,pack,24.37,120
+MED-1143,"Isolation gown AAMI level 2, size L, case of 50 — bulk pack x4",Apparel,pack,243.71,1200
+MED-1144,"Nitrile exam gloves powder-free, size XL, box of 100 — bulk pack x4",Gloves,pack,37.32,12
+MED-1145,"Vinyl exam gloves powder-free, size XL, box of 100 — bulk pack x4",Gloves,pack,24.37,120
+MED-1146,"Isolation gown AAMI level 2, size XL, case of 50 — bulk pack x4",Apparel,pack,243.71,800
+MED-1147,"Syringe 1 mL luer lock, sterile, box of 100 — bulk pack x4",Syringes,pack,45.32,200
+MED-1148,"Syringe 3 mL luer lock, sterile, box of 100 — bulk pack x4",Syringes,pack,52.17,350
+MED-1149,"Syringe 5 mL luer lock, sterile, box of 100 — bulk pack x4",Syringes,pack,59.02,800
+MED-1150,"Syringe 10 mL luer lock, sterile, box of 100 — bulk pack x4",Syringes,pack,76.16,500
+MED-1151,"Syringe 20 mL luer lock, sterile, box of 100 — bulk pack x4",Syringes,pack,110.43,2000
+MED-1152,"Hypodermic needle 18G x 1"", box of 100 — bulk pack x4",Needles,pack,41.51,60
+MED-1153,"Hypodermic needle 20G x 1"", box of 100 — bulk pack x4",Needles,pack,39.98,24
+MED-1154,"Hypodermic needle 21G x 1"", box of 100 — bulk pack x4",Needles,pack,39.22,12
+MED-1155,"Hypodermic needle 22G x 1"", box of 100 — bulk pack x4",Needles,pack,38.46,500
+MED-1156,"Hypodermic needle 23G x 1"", box of 100 — bulk pack x4",Needles,pack,37.70,12
+MED-1157,"Hypodermic needle 25G x 1"", box of 100 — bulk pack x4",Needles,pack,36.18,500
+MED-1158,"Hypodermic needle 27G x 1"", box of 100 — bulk pack x4",Needles,pack,34.65,40
+MED-1159,"Hypodermic needle 30G x 1"", box of 100 — bulk pack x4",Needles,pack,32.37,24
+MED-1160,"Gauze sponge 2x2 8-ply sterile, box of 50 — bulk pack x4",Wound care,pack,22.85,12
