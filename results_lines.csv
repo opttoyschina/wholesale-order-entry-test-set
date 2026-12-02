@@ -1,0 +1,550 @@
+order,line,key_expect,key_sku,buyer_wrote,verdict,detail
+A-001,1,exact,MRO-1001,MRO-1001 — 30 pcs,ok,taken
+A-001,2,choose,,"6205 bearings, any seal style — 8 pcs",ok,"offered ['MRO-1051', 'MRO-1050', 'MRO-1049']"
+A-001,3,exact,MRO-1154,"silver repair tape, 2 inches wide and 60 yards long, 2 cases of 24",ok,offered for a person to choose
+A-001,4,not_in_catalog,,motor starter contactor 24V — 2 pcs,ok,not put into the order
+A-001,5,choose,,"MRO-9002, 6000-ZZ bearing — 6 pcs",ok,"offered ['MRO-1002', 'MRO-1003', 'MRO-1006']"
+A-002,1,exact,MRO-1170,"MRO-1170: 300 individual bolts, not 300 boxes",ok,taken
+A-002,2,exact,MRO-1175,"zinc M6 nuts, 100 in each box — 2 boxes",ok,offered for a person to choose
+A-002,3,choose,,M6 washers — 3 boxes,ok,"offered ['MRO-1176', 'MRO-1177', 'MRO-1184']"
+A-003,1,exact,MRO-1105,"MRO-1105 — 40 pieces; make that 60, not 40",ok,taken
+A-003,2,exact,MRO-1106,A-section wrapped drive belt marked A42 — 12 pieces,ok,offered for a person to choose
+A-003,3,ask,,"bearing for the old conveyor, same as last time — 4 pieces",ok,needs_review
+A-004,1,exact,MRO-1155,MRO-1155 — 3 cases,ok,taken
+A-004,2,exact,MRO-1156,"UV-resistant black ties, eight inches, bags of a thousand — 4 packs",ok,offered for a person to choose
+A-004,3,ask,MRO-1152,MRO-1152,ok,missing_quantity
+A-005,1,exact,MRO-1138,MRO-1138 | 2 | box,ok,taken
+A-005,2,exact,MRO-1154,MRO-1154 | 3 | case,ok,taken
+A-005,3,exact,MRO-1159,MRO-1159 | 4 | pack,ok,taken
+A-005,4,choose,,6203 bearing | 12 | each,ok,"offered ['MRO-1045', 'MRO-1044', 'MRO-1043']"
+A-006,1,exact,MRO-1209,MRO-1209 — 70 pieces,ok,taken
+A-006,2,exact,MRO-1211,steel male adapter from 3/8 NPT to male JIC — 10 pieces,ok,offered for a person to choose
+A-006,3,exact,MRO-1212,3/8 JIC steel elbow at ninety degrees — 2 pieces,ok,offered for a person to choose
+A-007,1,exact,MRO-1146,MRO-1146 — 2 dozen pairs,ok,taken
+A-007,2,exact,MRO-1152,clear anti-fog protective eyewear in twelve-piece packs — 3 packs,ok,offered for a person to choose
+A-007,3,choose,,safety glasses — 2 packs,ok,"offered ['MRO-1153', 'MRO-1152', 'MRO-1165']"
+A-008,1,exact,MRO-1179,MRO-1179 — 2 boxes,ok,taken
+A-008,2,exact,MRO-1183,"zinc-plated M8 hex nuts, hundred-count boxes — 3 boxes",ok,offered for a person to choose
+A-008,3,ask,MRO-1180,"MRO-1180: 2 boxes on the PO, 3 boxes on the requisition; nobody knows which is right",ok,missing_quantity
+A-009,1,exact,MRO-1006,MRO-1006 — 15 pcs,ok,taken
+A-009,2,exact,MRO-1122,"wrapped B-section drive belt, B50 marking — 7 pcs",ok,offered for a person to choose
+A-009,3,not_in_catalog,,VFD 480V 5 hp — 1 unit,ok,not put into the order (close products offered)
+A-010,1,exact,MRO-1154,"MRO-1154 — 48 rolls, supplied as your 24-roll cases",ok,taken
+A-010,2,exact,MRO-1155,"11-ounce WD-40 multi-purpose spray, cases of twelve — 4 cases",ok,offered for a person to choose
+A-011,1,exact,MRO-1188,MRO-1188 — 4 boxes,ok,taken
+A-011,2,exact,MRO-1192,zinc M10 flat washers in boxes of two hundred — 2 boxes,ok,offered for a person to choose
+A-011,3,ask,MRO-1191,MRO-1191 — same as last time,ok,missing_quantity
+A-012,1,exact,MRO-1202,MRO-1202 | 9 | each,ok,taken
+A-012,2,exact,MRO-1205,quarter-inch steel male NPT-to-male-JIC adapter | 12 | each,ok,offered for a person to choose
+A-012,3,choose,,"quarter-inch hydraulic hose with female JIC ends, length undecided | 4 | each",expected_product_not_among_options,"offered ['MRO-1208', 'MRO-1214', 'MRO-1215']"
+A-013,1,exact,MRO-1196,MRO-1196 — 16 boxes,ok,taken
+A-013,2,exact,MRO-1199,M12 zinc hex nuts in hundred-count boxes — 2 boxes,ok,offered for a person to choose
+A-014,1,exact,MRO-1148,MRO-1148 — 5 packs,ok,taken
+A-014,2,exact,MRO-1149,"large nitrile-coated work gloves, twelve pairs per pack — 4 packs",ok,offered for a person to choose
+A-015,1,exact,MRO-1227,MRO-1227 — 18 pcs,ok,taken
+A-015,2,exact,MRO-1231,one-inch galvanised NPT tee — 5 pcs,ok,offered for a person to choose
+A-015,3,exact,MRO-1228,"one-inch two-wire hose with female JIC ends, ten feet long — 6 pcs",ok,offered for a person to choose
+A-016,1,ask,MRO-1154,MRO-1154 — 2 pallets; I don't know cases per pallet,ok,missing_quantity
+A-016,2,exact,MRO-1156,MRO-1156 — 3 packs,ok,taken
+A-016,3,ask,MRO-1158,MRO-1158 — 2 cartons; how many ten-packs fit a carton?,ok,missing_quantity
+A-017,1,exact,MRO-1161,MRO-1161 — 2 packs,ok,taken
+A-017,2,choose,,"jobber dril bits HSS, quarter-inch, six per pack — 3 packs",ok,"offered ['MRO-1159', 'MRO-1161', 'MRO-1163']"
+A-017,3,not_in_catalog,,rechargeable cordless impact wrench — 2 units,ok,not put into the order
+A-018,1,exact,MRO-1049,MRO-1049 — 10 unidades,ok,taken
+A-018,2,exact,MRO-1100,correa envuelta de sección A con marca A30 — 6 unidades,ok,offered for a person to choose
+A-018,3,choose,,"rodamiento 6001, no sé el cierre — 4 unidades",ok,"offered ['MRO-1006', 'MRO-1005', 'MRO-1004']"
+A-019,1,exact,MRO-1178,MRO-1178 | 2 | box,ok,taken
+A-019,2,exact,MRO-1183,"tuercas hexagonales M8 cincadas, cajas de cien | 3 | box",ok,offered for a person to choose
+A-019,3,choose,,"arandelas M8, ¿planas o de presión? no lo indica el operario | 2 | box",ok,"offered ['MRO-1184', 'MRO-1185', 'MRO-1183']"
+A-020,1,exact,MRO-1153,MRO-1153 — 4 paquets,ok,taken
+A-020,2,exact,MRO-1157,"liens noirs résistants aux UV, longueur 14 pouces, sachets de 500 — 2 paquets",ok,offered for a person to choose
+A-020,3,choose,,"lunettes de protection, modèle non précisé — 2 paquets",ok,"offered ['MRO-1153', 'MRO-1152']"
+A-021,1,exact,MRO-1007,MRO-1007 — 3 pièces,ok,taken
+A-021,2,exact,MRO-1117,"courroie enveloppée section B, repère B40 — 8 pièces",ok,offered for a person to choose
+A-021,3,not_in_catalog,,pompe hydraulique électrique complète — 1 pièce,ok,not put into the order (close products offered)
+A-022,1,exact,MRO-1186,MRO-1186 — 2 Schachteln,ok,taken
+A-022,2,exact,MRO-1191,"verzinkte M10-Sechskantmuttern, hundert je Schachtel — 3 Schachteln",ok,offered for a person to choose
+A-022,3,choose,,"6205-Kugellager, Dichtung unbekannt — 6 Stück",ok,"offered ['MRO-1051', 'MRO-1050', 'MRO-1049']"
+A-023,1,exact,MRO-1155,MRO-1155 — 3 صناديق من 12 عبوة,ok,taken
+A-023,2,exact,MRO-1152,نظارات حماية بعدسات شفافة مضادة للضباب، عبوة من 12 قطعة — عبوتان,ok,offered for a person to choose
+A-023,3,not_in_catalog,,محرك كهربائي ثلاثي الطور — قطعتان,ok,not put into the order
+A-024,1,exact,MRO-1001,MRO-1001 | 1 | each,ok,taken
+A-024,2,exact,MRO-1002,MRO-1002 | 2 | each,ok,taken
+A-024,3,exact,MRO-1004,MRO-1004 | 3 | each,ok,taken
+A-024,4,exact,MRO-1005,MRO-1005 | 4 | each,ok,taken
+A-024,5,exact,MRO-1010,MRO-1010 | 5 | each,ok,taken
+A-024,6,exact,MRO-1011,MRO-1011 | 1 | each,ok,taken
+A-024,7,exact,MRO-1049,MRO-1049 | 2 | each,ok,taken
+A-024,8,exact,MRO-1050,MRO-1050 | 3 | each,ok,taken
+A-024,9,exact,MRO-1100,MRO-1100 | 4 | each,ok,taken
+A-024,10,exact,MRO-1101,MRO-1101 | 5 | each,ok,taken
+A-024,11,exact,MRO-1105,MRO-1105 | 1 | each,ok,taken
+A-024,12,exact,MRO-1117,MRO-1117 | 2 | each,ok,taken
+A-024,13,exact,MRO-1128,MRO-1128 | 3 | box,ok,taken
+A-024,14,exact,MRO-1130,MRO-1130 | 4 | box,ok,taken
+A-024,15,exact,MRO-1144,MRO-1144 | 5 | pack,ok,taken
+A-024,16,exact,MRO-1145,MRO-1145 | 1 | pack,ok,taken
+A-024,17,exact,MRO-1152,MRO-1152 | 2 | pack,ok,taken
+A-024,18,exact,MRO-1154,MRO-1154 | 3 | case,ok,taken
+A-024,19,exact,MRO-1155,MRO-1155 | 4 | case,ok,taken
+A-024,20,exact,MRO-1156,MRO-1156 | 5 | pack,ok,taken
+A-024,21,exact,MRO-1170,MRO-1170 | 1 | box,ok,taken
+A-024,22,exact,MRO-1175,MRO-1175 | 2 | box,ok,taken
+A-024,23,exact,MRO-1202,MRO-1202 | 3 | each,ok,taken
+A-024,24,exact,MRO-1205,MRO-1205 | 4 | each,ok,taken
+A-024,25,choose,,"Kugellager 6205, Ausführung nicht angegeben | 8 | each",ok,"offered ['MRO-1051', 'MRO-1050', 'MRO-1049']"
+A-024,26,exact,MRO-1154,"silbernes Reparaturklebeband, 2 Zoll breit, 60 Yard lang, Kisten mit 24 Rollen | 2 | case",ok,offered for a person to choose
+A-024,27,choose,,"MRO-9002, Lager 6000-ZZ | 3 | each",ok,"offered ['MRO-1002', 'MRO-1003', 'MRO-1006']"
+A-024,28,not_in_catalog,,elektrischer Schweißtransformator | 1 | each,ok,not put into the order
+A-025,1,exact,MRO-1001,MRO-1001 — 2 each (job A),ok,taken
+A-025,2,exact,MRO-1002,MRO-1002 — 3 each (job B),ok,taken
+A-025,3,exact,MRO-1004,MRO-1004 — 4 each (job C),ok,taken
+A-025,4,exact,MRO-1005,MRO-1005 — 5 each (job D),ok,taken
+A-025,5,exact,MRO-1010,MRO-1010 — 6 each (job E),ok,taken
+A-025,6,exact,MRO-1011,MRO-1011 — 7 each (job F),ok,taken
+A-025,7,exact,MRO-1049,MRO-1049 — 8 each (job G),ok,taken
+A-025,8,exact,MRO-1050,MRO-1050 — 2 each (job H),ok,taken
+A-025,9,exact,MRO-1100,MRO-1100 — 3 each (job I),ok,taken
+A-025,10,exact,MRO-1101,MRO-1101 — 4 each (job J),ok,taken
+A-025,11,exact,MRO-1105,MRO-1105 — 5 each (job K),ok,taken
+A-025,12,exact,MRO-1117,MRO-1117 — 6 each (job L),ok,taken
+A-025,13,exact,MRO-1128,MRO-1128 — 7 box (job M),ok,taken
+A-025,14,exact,MRO-1130,MRO-1130 — 8 box (job N),ok,taken
+A-025,15,exact,MRO-1144,MRO-1144 — 2 pack (job O),ok,taken
+A-025,16,exact,MRO-1145,MRO-1145 — 3 pack (job P),ok,taken
+A-025,17,exact,MRO-1152,MRO-1152 — 4 pack (job Q),ok,taken
+A-025,18,exact,MRO-1154,MRO-1154 — 5 case (job R),ok,taken
+A-025,19,exact,MRO-1155,MRO-1155 — 6 case (job S),ok,taken
+A-025,20,exact,MRO-1156,MRO-1156 — 7 pack (job T),ok,taken
+A-025,21,exact,MRO-1170,MRO-1170 — 8 box (job U),ok,taken
+A-025,22,exact,MRO-1175,MRO-1175 — 2 box (job V),ok,taken
+A-025,23,exact,MRO-1202,MRO-1202 — 3 each (job W),ok,taken
+A-025,24,exact,MRO-1205,MRO-1205 — 4 each (job X),ok,taken
+A-025,25,exact,MRO-1001,"MRO-1001 — another 10 pcs for the annex, ADD to the earlier allocation",ok,taken
+A-025,26,exact,MRO-1157,"black UV ties fourteen inches long, five-hundred-count packs — 3 packs",ok,offered for a person to choose
+A-025,27,choose,,6203 ball bearings — 9 pieces,ok,"offered ['MRO-1045', 'MRO-1044', 'MRO-1043']"
+A-025,28,not_in_catalog,,pneumatic impact wrench — 2 units,ok,not put into the order
+A-025,29,choose,,MRO-9002 6000-ZZ bearing — 5 pieces,ok,"offered ['MRO-1002', 'MRO-1003', 'MRO-1006']"
+A-025,30,exact,MRO-1148,MRO-1148 — 2 packs,ok,taken
+A-025,31,exact,MRO-1207,quarter-inch galvanized NPT tees — 6 pieces,ok,offered for a person to choose
+A-025,32,exact,MRO-1170,MRO-1170 — 200 bolts in standard boxes of a hundred,ok,taken
+A-026,1,exact,MED-1001,MED-1001 — 20 boxes,ok,taken
+A-026,2,choose,,"medium powder-free exam gloves, single boxes of 100, material not specified — 6 boxes",ok,"offered ['MED-1004', 'MED-1005', 'MED-1001']"
+A-026,3,exact,MED-1044,single red one-quart sharps bins — 8 each,ok,offered for a person to choose
+A-026,4,not_in_catalog,,portable ultrasound scanner — 1 unit,ok,not put into the order (close products offered)
+A-026,5,choose,,"MED-9004, medium nitrile gloves 100/box — 2 boxes",ok,"offered ['MED-1004', 'MED-1071', 'MED-1001']"
+A-027,1,exact,MED-1014,MED-1014 — 500 individual syringes in the standard 100-count boxes,ok,taken
+A-027,2,exact,MED-1020,"one-inch 21-gauge needles, standard boxes of a hundred — 2 boxes",ok,offered for a person to choose
+A-027,3,exact,MED-1026,"single-box 2x2 sterile eight-layer gauze, fifty per box — 3 boxes",ok,offered for a person to choose
+A-028,1,exact,MED-1038,"MED-1038 — 40 individual thermometers; make that 60, not 40",ok,taken
+A-028,2,exact,MED-1039,"adult reusable BP arm cuffs, supplied individually — 4 each",ok,offered for a person to choose
+A-028,3,choose,,"adult or child cuff, individual units; nurse hasn't specified — 2 each",ok,"offered ['MED-1039', 'MED-1040', 'MED-1106']"
+A-029,1,exact,MED-1064,MED-1064 — 3 cases,ok,taken
+A-029,2,exact,MED-1067,"instant cold packs, standard cases of twenty-four — 4 cases",ok,offered for a person to choose
+A-029,3,ask,MED-1036,MED-1036,ok,missing_quantity
+A-030,1,exact,MED-1043,MED-1043 | 2 | case,ok,taken
+A-030,2,exact,MED-1037,MED-1037 | 3 | box,ok,taken
+A-030,3,exact,MED-1071,MED-1071 | 4 | pack,ok,taken
+A-030,4,choose,,"medium exam gloves, single 100-count boxes, material omitted | 8 | box",ok,"offered ['MED-1004', 'MED-1005', 'MED-1001']"
+A-031,1,exact,MED-1033,MED-1033 — 4 boxes,ok,taken
+A-031,2,exact,MED-1035,NIOSH N95 respirators in standard twenty-count boxes — 5 boxes,ok,offered for a person to choose
+A-031,3,exact,MED-1034,"level-three procedure masks, standard fifty-count boxes — 45 boxes",ok,offered for a person to choose
+A-032,1,exact,MED-1038,MED-1038 — 2 dozen individual units,ok,taken
+A-032,2,exact,MED-1044,"red one-quart used-needle bins, individual units — 12 each",ok,offered for a person to choose
+A-032,3,choose,,"reusable BP cuffs supplied individually, size missing — 3 each",ok,"offered ['MED-1039', 'MED-1040', 'MED-1106']"
+A-033,1,exact,MED-1071,MED-1071 — 3 bulk packs of two boxes,ok,taken
+A-033,2,exact,MED-1138,four-box bulk packs of medium nitrile powder-free exam gloves — 2 packs,ok,offered for a person to choose
+A-033,3,ask,MED-1004,MED-1004: request says 2 boxes but signed PO says 3; neither supersedes the other,ok,missing_quantity
+A-034,1,exact,MED-1050,MED-1050 — 5 each,ok,taken
+A-034,2,exact,MED-1049,"two-way latex Foley size 16Fr, single units — 6 each",ok,offered for a person to choose
+A-034,3,not_in_catalog,,"silicone Foley 16Fr, latex-free — 10 each",ok,not put into the order (close products offered)
+A-035,1,exact,MED-1043,MED-1043 — 24 rolls; use the standard cases of twelve,ok,taken
+A-035,2,exact,MED-1041,"4-ounce sterile sample pots, standard hundred-count cases — 2 cases",ok,offered for a person to choose
+A-035,3,exact,MED-1062,single adult dual-head stethoscopes — 3 each,ok,offered for a person to choose
+A-036,1,exact,MED-1059,MED-1059 — 30 boxes,ok,taken
+A-036,2,exact,MED-1061,"24-gauge safety IV cannulas, standard fifty-count boxes — 2 boxes",ok,offered for a person to choose
+A-036,3,ask,MED-1060,MED-1060 — same as last time,ok,missing_quantity
+A-037,1,exact,MED-1029,MED-1029 | 5 | pack,ok,taken
+A-037,2,exact,MED-1036,medium alcohol skin-prep pads in standard 200-count boxes | 8 | box,ok,offered for a person to choose
+A-037,3,choose,,"2x2 gauze in packs, standard 200 pads OR doubled 400-pad packs, undecided | 3 | pack",ok,"offered ['MED-1027', 'MED-1094', 'MED-1036']"
+A-038,1,exact,MED-1030,MED-1030 — 15 boxes,ok,taken
+A-038,2,exact,MED-1042,wooden tongue blades in standard boxes of five hundred — 2 boxes,ok,offered for a person to choose
+A-039,1,exact,MED-1065,MED-1065 — 2 cases,ok,taken
+A-039,2,exact,MED-1064,standard twelve-bottle cases of sixteen-ounce sanitizing gel — 3 cases,ok,offered for a person to choose
+A-040,1,exact,MED-1053,MED-1053 — 2 cases,ok,taken
+A-040,2,exact,MED-1052,"15-drop-per-mL IV giving sets, standard fifty-set cases — 3 cases",ok,offered for a person to choose
+A-040,3,not_in_catalog,,infusion pump with battery — 1 unit,ok,not put into the order
+A-041,1,ask,MED-1032,MED-1032 — 2 pallets; don't know boxes per pallet,ok,missing_quantity
+A-041,2,exact,MED-1038,MED-1038 — 8 each,ok,taken
+A-041,3,ask,MED-1013,"MED-1013 — 3 cartons, carton size unknown",ok,missing_quantity
+A-042,1,exact,MED-1054,MED-1054 — 4 boxes,ok,taken
+A-042,2,choose,,standard ten-roll boxes of three-inch by five-yard elastic bandges — 3 boxes,ok,"offered ['MED-1055', 'MED-1122', 'MED-1054']"
+A-042,3,not_in_catalog,,sterile surgical scalpel no. 11 — 50 each,ok,not put into the order (close products offered)
+A-043,1,exact,MED-1007,MED-1007 — 6 cajas de 100,ok,taken
+A-043,2,exact,MED-1035,"respiradores N95 aprobados por NIOSH, cajas normales de veinte — 4 cajas",ok,offered for a person to choose
+A-043,3,choose,,"guantes de examen talla S, cajas normales de cien, material sin especificar — 2 cajas",ok,"offered ['MED-1001', 'MED-1002', 'MED-1068']"
+A-044,1,exact,MED-1041,MED-1041 | 2 | case,ok,taken
+A-044,2,exact,MED-1038,"termómetros digitales para uso oral, unidades sueltas | 6 | each",ok,offered for a person to choose
+A-044,3,choose,,"manguitos reutilizables para presión arterial, sin talla, unidades sueltas | 3 | each",ok,"offered ['MED-1039', 'MED-1040', 'MED-1106']"
+A-045,1,exact,MED-1067,MED-1067 — 2 caisses standard,ok,taken
+A-045,2,exact,MED-1064,"flacons de gel désinfectant de 16 onces, caisses standard de douze — 3 caisses",ok,offered for a person to choose
+A-045,3,choose,,"gants d'examen taille M, boîtes simples de cent, matière non précisée — 4 boîtes",ok,"offered ['MED-1004', 'MED-1005', 'MED-1031']"
+A-046,1,exact,MED-1040,MED-1040 — 3 unités,ok,taken
+A-046,2,exact,MED-1062,"stéthoscopes adultes à double pavillon, vendus à l'unité — 4 unités",ok,offered for a person to choose
+A-046,3,not_in_catalog,,défibrillateur automatique avec batterie — 1 unité,ok,not put into the order
+A-047,1,exact,MED-1016,MED-1016 — 4 Standardschachteln,ok,taken
+A-047,2,exact,MED-1013,"sterile 1-ml-Spritzen mit Luer-Lock, normale Hunderterschachteln — 2 Schachteln",ok,offered for a person to choose
+A-047,3,choose,,"Untersuchungshandschuhe Größe L, einzelne Hunderterschachteln, Material offen — 3 Schachteln",ok,"offered ['MED-1007', 'MED-1008', 'MED-1014']"
+A-048,1,exact,MED-1038,MED-1038 — 6 قطع منفردة,ok,taken
+A-048,2,exact,MED-1044,حاويات حمراء للإبر المستعملة بسعة ربع جالون، تباع منفردة — 4 قطع,ok,offered for a person to choose
+A-048,3,not_in_catalog,,جهاز أشعة سينية متنقل — جهاز واحد,ok,not put into the order (close products offered)
+A-049,1,exact,MED-1001,MED-1001 | 1 | box,ok,taken
+A-049,2,exact,MED-1002,MED-1002 | 2 | box,ok,taken
+A-049,3,exact,MED-1004,MED-1004 | 3 | box,ok,taken
+A-049,4,exact,MED-1005,MED-1005 | 4 | box,ok,taken
+A-049,5,exact,MED-1007,MED-1007 | 5 | box,ok,taken
+A-049,6,exact,MED-1008,MED-1008 | 1 | box,ok,taken
+A-049,7,exact,MED-1013,MED-1013 | 2 | box,ok,taken
+A-049,8,exact,MED-1014,MED-1014 | 3 | box,ok,taken
+A-049,9,exact,MED-1016,MED-1016 | 4 | box,ok,taken
+A-049,10,exact,MED-1018,MED-1018 | 5 | box,ok,taken
+A-049,11,exact,MED-1020,MED-1020 | 1 | box,ok,taken
+A-049,12,exact,MED-1026,MED-1026 | 2 | box,ok,taken
+A-049,13,exact,MED-1028,MED-1028 | 3 | box,ok,taken
+A-049,14,exact,MED-1032,MED-1032 | 4 | box,ok,taken
+A-049,15,exact,MED-1033,MED-1033 | 5 | box,ok,taken
+A-049,16,exact,MED-1035,MED-1035 | 1 | box,ok,taken
+A-049,17,exact,MED-1036,MED-1036 | 2 | box,ok,taken
+A-049,18,exact,MED-1038,MED-1038 | 3 | each,ok,taken
+A-049,19,exact,MED-1039,MED-1039 | 4 | each,ok,taken
+A-049,20,exact,MED-1041,MED-1041 | 5 | case,ok,taken
+A-049,21,exact,MED-1043,MED-1043 | 1 | case,ok,taken
+A-049,22,exact,MED-1044,MED-1044 | 2 | each,ok,taken
+A-049,23,exact,MED-1051,MED-1051 | 3 | case,ok,taken
+A-049,24,exact,MED-1067,MED-1067 | 4 | case,ok,taken
+A-049,25,choose,,"Untersuchungshandschuhe Größe M, einzelne Hunderterschachteln, Material fehlt | 6 | box",ok,"offered ['MED-1004', 'MED-1005', 'MED-1071']"
+A-049,26,exact,MED-1044,einzelne rote Einquart-Behälter für gebrauchte Nadeln | 7 | each,ok,offered for a person to choose
+A-049,27,choose,,"MED-9004, Nitrilhandschuhe M, normale Hunderterschachteln | 3 | box",ok,"offered ['MED-1004', 'MED-1071', 'MED-1014']"
+A-049,28,not_in_catalog,,tragbares Ultraschallgerät | 1 | each,ok,not put into the order
+A-050,1,exact,MED-1001,MED-1001 — 2 box (job A),ok,taken
+A-050,2,exact,MED-1002,MED-1002 — 3 box (job B),ok,taken
+A-050,3,exact,MED-1004,MED-1004 — 4 box (job C),ok,taken
+A-050,4,exact,MED-1005,MED-1005 — 5 box (job D),ok,taken
+A-050,5,exact,MED-1007,MED-1007 — 6 box (job E),ok,taken
+A-050,6,exact,MED-1008,MED-1008 — 7 box (job F),ok,taken
+A-050,7,exact,MED-1013,MED-1013 — 8 box (job G),ok,taken
+A-050,8,exact,MED-1014,MED-1014 — 2 box (job H),ok,taken
+A-050,9,exact,MED-1016,MED-1016 — 3 box (job I),ok,taken
+A-050,10,exact,MED-1018,MED-1018 — 4 box (job J),ok,taken
+A-050,11,exact,MED-1020,MED-1020 — 5 box (job K),ok,taken
+A-050,12,exact,MED-1026,MED-1026 — 6 box (job L),ok,taken
+A-050,13,exact,MED-1028,MED-1028 — 7 box (job M),ok,taken
+A-050,14,exact,MED-1032,MED-1032 — 8 box (job N),ok,taken
+A-050,15,exact,MED-1033,MED-1033 — 2 box (job O),ok,taken
+A-050,16,exact,MED-1035,MED-1035 — 3 box (job P),ok,taken
+A-050,17,exact,MED-1036,MED-1036 — 4 box (job Q),ok,taken
+A-050,18,exact,MED-1038,MED-1038 — 5 each (job R),ok,taken
+A-050,19,exact,MED-1039,MED-1039 — 6 each (job S),ok,taken
+A-050,20,exact,MED-1041,MED-1041 — 7 case (job T),ok,taken
+A-050,21,exact,MED-1043,MED-1043 — 8 case (job U),ok,taken
+A-050,22,exact,MED-1044,MED-1044 — 2 each (job V),ok,taken
+A-050,23,exact,MED-1051,MED-1051 — 3 case (job W),ok,taken
+A-050,24,exact,MED-1067,MED-1067 — 4 case (job X),ok,taken
+A-050,25,exact,MED-1001,"MED-1001 — another 10 boxes for the annex, ADD to the earlier allocation",ok,taken
+A-050,26,exact,MED-1062,single adult dual-head stethoscopes — 4 each,ok,offered for a person to choose
+A-050,27,choose,,"small powder-free exam gloves, normal boxes of 100, material undecided — 3 boxes",ok,"offered ['MED-1001', 'MED-1002', 'MED-1004']"
+A-050,28,not_in_catalog,,portable ECG machine — 1 unit,ok,not put into the order (close products offered)
+A-050,29,choose,,"MED-9004 medium nitrile exam gloves, 100/box — 5 boxes",ok,"offered ['MED-1004', 'MED-1071', 'MED-1001']"
+A-050,30,exact,MED-1065,MED-1065 — 2 cases,ok,taken
+A-050,31,exact,MED-1064,standard twelve-bottle cases of sixteen-ounce sanitizer gel — 4 cases,ok,offered for a person to choose
+A-050,32,exact,MED-1014,MED-1014 — 200 syringes in standard boxes of a hundred,ok,taken
+B-001,1,exact,BLD-1003,BLD-1003 - 150 pcs,ok,taken
+B-001,2,exact,BLD-1039,20 bags of 80 lb type S mortar mix,ok,offered for a person to choose
+B-001,3,choose,,15 boxes of exterior deck screws,ok,"offered ['BLD-1033', 'BLD-1037', 'BLD-1029']"
+B-001,4,exact,BLD-1066,8 cases of clear silicone caulk (12 tubes per case),ok,offered for a person to choose
+B-002,1,exact,BLD-1022,25 sheets of 5/8 inch 4x8 CDX plywod sheathing,ok,offered for a person to choose
+B-002,2,not_in_catalog,,12 sheets of 7/16 inch 4x8 OSB roof decking,ok,not put into the order (close products offered)
+B-002,3,exact,BLD-1041,6 rolls of #15 roofing felt (4 sq),ok,offered for a person to choose
+B-002,4,exact,BLD-1040,10 bundles of architectural asphalt shingels,ok,offered for a person to choose
+B-003,1,exact,BLD-1001,2 dozen 8-foot 2x4 SPF #2 studs (individual boards),ok,offered for a person to choose
+B-003,2,exact,BLD-1051,6 bags of R19 fiberglass batt insulation,ok,offered for a person to choose
+B-003,3,exact,BLD-1062,4 packs of 3.5 inch satin nickel door hinges,ok,offered for a person to choose
+B-003,4,choose,,"10 pieces of schedule 40 PVC pipe, 10 ft length",ok,"offered ['BLD-1047', 'BLD-1048', 'BLD-1049']"
+B-004,1,exact,BLD-1043,BLD-1043: 80 bars,ok,taken
+B-004,2,exact,BLD-1061,12 boxes of 1/2 inch x 3-3/4 inch zinc concrete wedge anchors (50 per box),ok,offered for a person to choose
+B-004,3,ask,BLD-1056,1/4 inch x 2-1/4 inch zinc concrete wedge anchors (boxes of 50),ok,needs_review
+B-004,4,exact,BLD-1067,4 cases of 10 oz construction adhesive (24 per case),ok,offered for a person to choose
+B-005,1,exact,BLD-1038,50 bags of 80 lb standard concrete mix,ok,offered for a person to choose
+B-005,2,exact,BLD-1044,BLD-1044 - 35 pieces,ok,taken
+B-005,3,exact,BLD-1055,5 boxes of 16d vinyl coated framing nails (50 lb box),ok,offered for a person to choose
+B-006,1,exact,BLD-1021,"40 sheets of 1/2 inch 4x8 CDX plywood sheathing — wait, scratch that, make that 60, not 40",ok,offered for a person to choose
+B-006,2,exact,BLD-1050,18 bags of R13 fiberglass insulation batts,ok,offered for a person to choose
+B-006,3,exact,BLD-1030,BLD-1030 x 10 boxes,ok,taken
+B-006,4,not_in_catalog,,6 buckets of 5-gallon all-purpose drywall joint compound,ok,not put into the order (close products offered)
+B-007,1,choose,,"BLD-1029 (10 boxes of 1-1/4 inch coarse thread drywall screws, 5 lb)",took_code_over_description,took BLD-1029 without asking
+B-007,2,exact,BLD-1153,15 packs of 2x4 x 12' SPF #2 bulk pack x4,ok,offered for a person to choose
+B-007,3,choose,,30 pieces of 2x6 SPF #2 kiln dried lumber,ok,"offered ['BLD-1005', 'BLD-1006', 'BLD-1007']"
+B-007,4,exact,BLD-1063,12 packs of 4 inch black door hinges (3 per pack),ok,offered for a person to choose
+B-008,1,exact,BLD-1017,BLD-1017 - 24 posts,ok,taken
+B-008,2,exact,BLD-1052,10 bags of R30 fiberglass batts,ok,offered for a person to choose
+B-008,3,ask,,"Plus 10 boxes of the framing nails, same as last time",ok,needs_review
+B-008,4,exact,BLD-1070,5 bags of 3/4 inch schedule 40 PVC 90-degree elbows (10 per bag),ok,offered for a person to choose
+B-009,1,ask,BLD-1039,1 pallet of 80 lb type S mortar mix,ok,needs_review
+B-009,2,exact,BLD-1023,14 sheets of 3/4 inch 4x8 CDX plywood,ok,offered for a person to choose
+B-009,3,exact,BLD-1064,BLD-1064 x 6 packs,ok,taken
+B-009,4,exact,BLD-1065,4 packs of 2 inch angled paint brushes (12-pack),ok,offered for a person to choose
+B-010,1,exact,BLD-1027,BLD-1027: 30 sheets,ok,taken
+B-010,2,exact,BLD-1032,12 boxes of #6 x 2 inch coarse thread drywall screws (5 lb),ok,offered for a person to choose
+B-010,3,exact,BLD-1016,40 pieces of 2x10 x 16' SPF #2 lumber,ok,offered for a person to choose
+B-010,4,exact,BLD-1073,10 bags of 1 inch schedule 40 PVC tees (10 per bag),ok,offered for a person to choose
+B-011,1,exact,BLD-1042,"100 sticks of #3 grade 60 rebar, 20 ft",ok,offered for a person to choose
+B-011,2,not_in_catalog,,"40 sticks of #3 grade 60 rebar, 10 ft",ok,not put into the order (close products offered)
+B-011,3,choose,,25 boxes of 3/8 inch zinc concrete wedge anchors (50/box),ok,"offered ['BLD-1059', 'BLD-1058', 'BLD-1134']"
+B-011,4,exact,BLD-1074,15 bags of 2 inch schedule 40 PVC 90-degree elbows (10/bag),ok,offered for a person to choose
+B-012,1,choose,,BLD-1048 - 20 lengths of 4 inch schedule 40 PVC pipe x 10',took_code_over_description,took BLD-1048 without asking
+B-012,2,exact,BLD-1069,8 bags of 1/2 inch schedule 40 PVC tees (bag of 10),ok,offered for a person to choose
+B-012,3,exact,BLD-1045,60 pieces of 1/2 inch schedule 40 PVC pipe x 10',ok,offered for a person to choose
+B-012,4,exact,BLD-1072,BLD-1072 - 12 bags,ok,taken
+B-013,1,exact,BLD-1012,100 pieces of 2x8 x 16' SPF #2 kiln dried lumber,ok,offered for a person to choose
+B-013,2,exact,BLD-1026,BLD-1026: 45 sheets,ok,taken
+B-013,3,exact,BLD-1053,8 boxes of 8d vinyl coated framing nails (50 lb box),ok,offered for a person to choose
+B-014,1,exact,BLD-1001,BLD-1001: 200 pcs,ok,taken
+B-014,2,exact,BLD-1002,BLD-1002: 120 pcs,ok,taken
+B-014,3,exact,BLD-1003,80 pieces of 2x4 x 12' SPF #2 kiln dried lumber,ok,offered for a person to choose
+B-014,4,exact,BLD-1006,40 pieces of 2x6 x 10' SPF #2 kiln dried lumber,ok,offered for a person to choose
+B-014,5,exact,BLD-1009,BLD-1009: 50 pcs,ok,taken
+B-014,6,exact,BLD-1015,30 pieces of 2x10 x 12' SPF #2 kiln dried lumber,ok,offered for a person to choose
+B-014,7,exact,BLD-1018,20 pieces of 4x4 x 10' SPF #2 kiln dried lumber,ok,offered for a person to choose
+B-014,8,exact,BLD-1021,60 sheets of 1/2 inch 4x8 CDX plywood sheathing,ok,offered for a person to choose
+B-014,9,exact,BLD-1023,25 sheets of 3/4 inch 4x8 CDX plywood sheathing,ok,offered for a person to choose
+B-014,10,exact,BLD-1024,100 sheets of 1/2 inch 4x8 regular gypsum drywal,ok,offered for a person to choose
+B-014,11,exact,BLD-1027,40 sheets of 5/8 inch 4x12 regular gypsum board,ok,offered for a person to choose
+B-014,12,exact,BLD-1028,BLD-1028: 15 boxes,ok,taken
+B-014,13,exact,BLD-1030,12 boxes of #6 x 1-5/8 inch coarse thread drywall screws (5 lb),ok,offered for a person to choose
+B-014,14,exact,BLD-1035,10 boxes of #10 x 2-1/2 inch exterior coated deck screws (5 lb),ok,offered for a person to choose
+B-014,15,exact,BLD-1039,30 bags of 80 lb type S mortar mix,ok,offered for a person to choose
+B-014,16,exact,BLD-1040,18 bundles of architectural asphalt shingles,ok,offered for a person to choose
+B-014,17,exact,BLD-1041,12 rolls of #15 roofing felt (4 sq),ok,offered for a person to choose
+B-014,18,exact,BLD-1043,BLD-1043: 60 sticks,ok,taken
+B-014,19,exact,BLD-1048,25 pieces of 2 inch schedule 40 PVC pipe x 10',ok,offered for a person to choose
+B-014,20,exact,BLD-1051,35 bags of R19 fiberglass insulation batts,ok,offered for a person to choose
+B-014,21,exact,BLD-1054,10 boxes of 10d vinyl coated framing nails (50 lb box),ok,offered for a person to choose
+B-014,22,exact,BLD-1058,8 boxes of 3/8 inch x 2-1/4 inch zinc concrete wedge anchors (box of 50),ok,offered for a person to choose
+B-014,23,exact,BLD-1062,20 packs of 3.5 inch satin nickel door hinges (3/pack),ok,offered for a person to choose
+B-014,24,exact,BLD-1064,"10 packs of 9 inch paint rollers, 3/8 inch nap (6/pack)",ok,offered for a person to choose
+B-014,25,exact,BLD-1066,6 cases of clear silicone caulk 10.1 oz (case of 12),ok,offered for a person to choose
+B-014,26,exact,BLD-1072,15 bags of 1 inch schedule 40 PVC 90-degree elbows (bag of 10),ok,offered for a person to choose
+B-014,27,choose,,25 sheets of drywall (size not specified yet),ok,"offered ['BLD-1026', 'BLD-1024', 'BLD-1025']"
+B-014,28,not_in_catalog,,12 rolls of R-38 unfaced batt insulation,ok,not put into the order (close products offered)
+B-015,1,exact,BLD-1004,BLD-1004 - 60 piezas,ok,taken
+B-015,2,exact,BLD-1021,25 hojas de madera contrachapada CDX de 1/2 pulgada 4x8,ok,offered for a person to choose
+B-015,3,choose,,10 cajas de tornillos para tabla roca (drywall),ok,"offered ['BLD-1032', 'BLD-1036', 'BLD-1028']"
+B-015,4,exact,BLD-1038,15 bolsas de mezcla de concreto de 80 lb,ok,offered for a person to choose
+B-016,1,exact,BLD-1043,40 varillas de acero corrugado #4 de 20 pies grado 60,ok,offered for a person to choose
+B-016,2,exact,BLD-1056,12 cajas de taquetes de expansión para concreto 1/4 x 2-1/4 pulgadas (caja de 50),ok,offered for a person to choose
+B-016,3,not_in_catalog,,10 tubos de cobre tipo L de 3/4 pulgada x 10 pies,ok,not put into the order (close products offered)
+B-016,4,exact,BLD-1046,BLD-1046: 30 piezas,ok,taken
+B-017,1,exact,BLD-1026,35 panneaux de placoplâtre standard 5/8 pouce 4x8,ok,offered for a person to choose
+B-017,2,ask,BLD-1041,Rouleaux de feutre bitumé #15 (4 sq),ok,needs_review
+B-017,3,exact,BLD-1050,BLD-1050 : 14 sacs,ok,taken
+B-018,1,exact,BLD-1019,BLD-1019 : 16 poteaux,ok,taken
+B-018,2,exact,BLD-1055,20 boîtes de clous de charpente 16d revêtus vinyle (50 lb),ok,offered for a person to choose
+B-018,3,choose,,10 paquets de charnières de porte,ok,"offered ['BLD-1063', 'BLD-1062', 'BLD-1138']"
+B-018,4,exact,BLD-1066,6 caisses de mastic silicone transparent 10.1 oz (12 par caisse),ok,offered for a person to choose
+B-019,1,exact,BLD-1010,BLD-1010: 45 Stück,ok,taken
+B-019,2,exact,BLD-1023,15 Platten Sperrholz 3/4 Zoll 4x8 CDX,ok,offered for a person to choose
+B-019,3,exact,BLD-1073,8 Beutel 1-Zoll PVC T-Stücke Schedule 40 (10er-Pack),ok,offered for a person to choose
+B-019,4,not_in_catalog,,10 Rollen Dampfsperrfolie PE 200 my,ok,not put into the order
+B-020,1,exact,BLD-1036,BLD-1036: 12 Kartons,ok,taken
+B-020,2,choose,,20 Säcke Glaswolle-Dämmung,ok,"offered ['BLD-1050', 'BLD-1051', 'BLD-1052']"
+B-020,3,exact,BLD-1071,10 Beutel 3/4 Zoll PVC T-Stücke Schedule 40 (10 Stück pro Beutel),ok,offered for a person to choose
+B-021,1,exact,BLD-1008,BLD-1008 : 50 قطعة,ok,taken
+B-021,2,exact,BLD-1023,30 لوح خشب أبلكاش CDX سماكة 3/4 بوصة مقاس 4x8,ok,offered for a person to choose
+B-021,3,choose,,15 كرتون براغي سطح خارجي (Deck screws),ok,"offered ['BLD-1033', 'BLD-1037', 'BLD-1029']"
+B-021,4,exact,BLD-1070,10 أكياس أكواع PVC زاوية 90 درجة مقاس 3/4 بوصة (10 قطع بالكيس),ok,offered for a person to choose
+B-022,1,exact,BLD-1011,BLD-1011 | 40 | each,ok,taken
+B-022,2,exact,BLD-1027,"Drywall 5/8"" 4x12 regular gypsum board | 30 | sheet",ok,offered for a person to choose
+B-022,3,choose,,Concrete wedge anchor 1/2 inch zinc (box of 50) | 10 | box,ok,"offered ['BLD-1060', 'BLD-1061', 'BLD-1135']"
+B-022,4,exact,BLD-1065,"Paint brush 2 inch angled, pack of 12 | 8 | pack",ok,offered for a person to choose
+B-022,5,not_in_catalog,,3-inch schedule 40 PVC pipe x 10' | 15 | each,ok,not put into the order (close products offered)
+B-023,1,exact,BLD-1037,"BLD-1037 | Deck screws #10 x 3"" exterior coated, 5 lb box | 30 | box",ok,taken
+B-023,2,exact,BLD-1080,BLD-1080 | Lumber 2x6 x 8' bulk pack x2 | 25 | pack,ok,taken
+B-023,3,exact,BLD-1067,24-pack 10 oz construction adhesive case | 6 | case,ok,offered for a person to choose
+B-023,4,exact,BLD-1047,BLD-1047 | 1 inch sched 40 PVC 10ft | 20 | each,ok,taken
+B-024,1,exact,BLD-1013,BLD-1013 | 30 | each,ok,taken
+B-024,2,exact,BLD-1052,"Fiberglass insulation R30 batts, bag | 12 | bag",ok,offered for a person to choose
+B-024,3,choose,,4x4 SPF #2 lumber | 16 | each,ok,"offered ['BLD-1017', 'BLD-1018', 'BLD-1019']"
+B-024,4,exact,BLD-1068,PVC elbow 90 deg 1/2 in sched 40 (bag of 10) | 10 | bag,ok,offered for a person to choose
+B-025,1,exact,BLD-1001,BLD-1001 | 100 | each,ok,taken
+B-025,2,exact,BLD-1005,BLD-1005 | 30 | each,ok,taken
+B-025,3,exact,BLD-1008,Madera 2x6 x 16' SPF #2 secada al horno | 40 | each,ok,offered for a person to choose
+B-025,4,exact,BLD-1011,Madera 2x8 x 12' SPF #2 secada al horno | 25 | each,ok,offered for a person to choose
+B-025,5,exact,BLD-1014,BLD-1014 | 20 | each,ok,taken
+B-025,6,exact,BLD-1017,Poste 4x4 x 8' SPF #2 | 18 | each,ok,offered for a person to choose
+B-025,7,exact,BLD-1021,BLD-1021 | 45 | sheet,ok,taken
+B-025,8,exact,BLD-1022,"Contrachapado 5/8"" 4x8 CDX | 20 | sheet",ok,offered for a person to choose
+B-025,9,exact,BLD-1025,"Tablaroca regular 1/2"" 4x12 | 10 | sheet",ok,offered for a person to choose
+B-025,10,exact,BLD-1026,BLD-1026 | 50 | sheet,ok,taken
+B-025,11,exact,BLD-1028,"Tornillos drywall #6 x 1-1/4"" caja 5 lb | 8 | box",ok,offered for a person to choose
+B-025,12,exact,BLD-1036,"Tornillos drywall #6 x 3"" caja 5 lb | 10 | box",ok,offered for a person to choose
+B-025,13,exact,BLD-1033,"Tornillos deck #10 x 2"" exterior caja 5 lb | 12 | box",ok,offered for a person to choose
+B-025,14,exact,BLD-1039,Mortero tipo S saco 80 lb | 40 | bag,ok,offered for a person to choose
+B-025,15,exact,BLD-1040,Tejas asfálticas arquitectónicas paquete | 15 | bundle,ok,offered for a person to choose
+B-025,16,exact,BLD-1041,Fieltro para techo #15 rollo 4 sq | 8 | roll,ok,offered for a person to choose
+B-025,17,exact,BLD-1044,Varilla #5 x 20' grado 60 | 35 | each,ok,offered for a person to choose
+B-025,18,exact,BLD-1046,"Tubo PVC 3/4"" cedula 40 x 10' | 50 | each",ok,offered for a person to choose
+B-025,19,exact,BLD-1049,"Tubo PVC 4"" cedula 40 x 10' | 10 | each",ok,offered for a person to choose
+B-025,20,exact,BLD-1050,Aislamiento fibra de vidrio R13 bolsa | 22 | bag,ok,offered for a person to choose
+B-025,21,exact,BLD-1053,Clavos para estructura 8d caja 50 lb | 6 | box,ok,offered for a person to choose
+B-025,22,exact,BLD-1057,"Anclaje de cuña concreto 1/4 x 3-3/4"" caja 50 | 5 | box",ok,offered for a person to choose
+B-025,23,exact,BLD-1063,"Bisagra puerta 4"" negra paquete de 3 | 10 | pack",ok,offered for a person to choose
+B-025,24,exact,BLD-1064,"Rodillo pintura 9"" pelo 3/8"" paquete de 6 | 6 | pack",ok,offered for a person to choose
+B-025,25,choose,,Codos PVC 90 grados | 12 | bag,ok,"offered ['BLD-1072', 'BLD-1074', 'BLD-1068']"
+B-025,26,not_in_catalog,,Pintura látex blanca cubeta 5 galones | 10 | each,ok,not put into the order (close products offered)
+B-026,1,exact,FOOD-1010,FOOD-1010 - 15 cases,ok,taken
+B-026,2,exact,FOOD-1012,"12 cases of dome lids for 16 oz cups (1,000 per case)",ok,offered for a person to choose
+B-026,3,choose,,20 cases of clear plastic cold cups,expected_product_not_among_options,"offered ['FOOD-1014', 'FOOD-1067', 'FOOD-1120']"
+B-026,4,exact,FOOD-1053,6 cases of 2 oz portion cups with lids (case of 2500),ok,offered for a person to choose
+B-027,1,exact,FOOD-1003,30 cases of dome lids for 8 oz cups (1000/cs),ok,offered for a person to choose
+B-027,2,exact,FOOD-1041,10 cases of heavy weight plastic forks (1000/cs),ok,offered for a person to choose
+B-027,3,not_in_catalog,,10 cases of heavy weight plastic spoons (1000/cs),ok,not put into the order (close products offered)
+B-027,4,exact,FOOD-1039,8 cases of 15 inch 2-ply white dinner napkns (case of 1000),ok,offered for a person to choose
+B-028,1,exact,FOOD-1007,"4,000 individual 12 oz paper hot cups",ok,offered for a person to choose
+B-028,2,exact,FOOD-1036,10 bundles of 14 inch corrugated kraft pizza boxes (50 per bundle),ok,offered for a person to choose
+B-028,3,choose,,6 cases of aluminum steam table pans,ok,"offered ['FOOD-1024', 'FOOD-1025', 'FOOD-1077']"
+B-028,4,exact,FOOD-1052,5 cases of black nylon hairnets (1000 per case),ok,offered for a person to choose
+B-029,1,exact,FOOD-1019,FOOD-1019: 10 cases,ok,taken
+B-029,2,ask,FOOD-1046,Rolls of 18 inch x 2000 ft commercial plastic wrap,ok,needs_review
+B-029,3,exact,FOOD-1045,8 boxes of 12x10.75 aluminum foil sheets (500 per box),ok,offered for a person to choose
+B-029,4,exact,FOOD-1044,12 bundles of #8 kraft paper bags (500/bundle),ok,offered for a person to choose
+B-030,1,exact,FOOD-1068,FOOD-1068 - 10 packs,ok,taken
+B-030,2,exact,FOOD-1014,15 cases of 20 oz clear PET plastic cold cups (1000/case),ok,offered for a person to choose
+B-030,3,exact,FOOD-1048,20 cases of 9 inch heavy duty paper plates (500/case),ok,offered for a person to choose
+B-030,4,exact,FOOD-1043,12 cases of wrapped 7.75 inch jumbo straws (case of 2000),ok,offered for a person to choose
+B-031,1,exact,FOOD-1010,"40 cases of 16 oz paper hot cups (1000 per case) — actually make that 60, not 40, we expect big crowds",ok,offered for a person to choose
+B-031,2,exact,FOOD-1020,15 cases of 32 oz kraft to-go containers (200/cs),ok,offered for a person to choose
+B-031,3,exact,FOOD-1042,FOOD-1042: 8 cases,ok,taken
+B-031,4,not_in_catalog,,10 packs of wooden coffee stir sticks (1000/pack),ok,not put into the order (close products offered)
+B-032,1,choose,,FOOD-1029: 10 cases of poly food service gloves size M (1000/cs),took_code_over_description,took FOOD-1029 without asking
+B-032,2,choose,,25 bundles of corrugated kraft pizza boxes (50 per bundle),ok,"offered ['FOOD-1034', 'FOOD-1035', 'FOOD-1036']"
+B-032,3,exact,FOOD-1051,6 cases of 2.25 lb aluminum foil containers with lids (250/cs),ok,offered for a person to choose
+B-032,4,exact,FOOD-1040,8 cases of 1-ply beverage napkins (4000/cs),ok,offered for a person to choose
+B-033,1,exact,FOOD-1022,FOOD-1022 - 14 cases,ok,taken
+B-033,2,exact,FOOD-1050,10 cases of 6.5 x 5.9 inch zip sandwich bags (1000/case),ok,offered for a person to choose
+B-033,3,ask,,"Also send 12 cases of our usual plastic deli containers, same as last time",ok,needs_review
+B-033,4,exact,FOOD-1049,6 cases of 10 inch heavy duty paper plates (500/case),ok,offered for a person to choose
+B-034,1,exact,FOOD-1001,FOOD-1001: 20 cases,ok,taken
+B-034,2,exact,FOOD-1016,10 cases of 16 oz kraft to-go containers (200/cs),ok,offered for a person to choose
+B-034,3,exact,FOOD-1031,15 cases of vinyl food service gloves size L (1000/cs),ok,offered for a person to choose
+B-034,4,exact,FOOD-1047,8 cases of 6 inch heavy duty paper plates (500/cs),ok,offered for a person to choose
+B-035,1,exact,FOOD-1113,FOOD-1113: 8 packs,ok,taken
+B-035,2,exact,FOOD-1062,10 packs of dome lid for 12 oz cup — bulk pack x2,ok,offered for a person to choose
+B-035,3,exact,FOOD-1097,6 packs of kraft paper bag #8 — bulk pack x2,ok,offered for a person to choose
+B-035,4,exact,FOOD-1160,4 packs of 8 oz paper hot cup — bulk pack x6,ok,offered for a person to choose
+B-036,1,choose,,FOOD-1018: 10 cases of 32 oz kraft to-go containers (200/cs),took_code_over_description,took FOOD-1018 without asking
+B-036,2,ask,FOOD-1037,5 dozen 16 inch corrugated kraft pizza boxes,ok,needs_review
+B-036,3,exact,FOOD-1023,8 cases of 48 oz plastic deli containers with lids (240/cs),ok,offered for a person to choose
+B-036,4,exact,FOOD-1030,FOOD-1030: 12 cases,ok,taken
+B-037,1,ask,FOOD-1010,2 pallets of 16 oz paper hot cups,ok,needs_review
+B-037,2,exact,FOOD-1019,15 cases of 24 oz plastic deli containers with lids (240/cs),ok,offered for a person to choose
+B-037,3,not_in_catalog,,10 cases of 9x9 inch hinged foam clamshell containers,ok,not put into the order (close products offered)
+B-037,4,exact,FOOD-1024,8 cases of half size deep aluminum steam table pans (100/cs),ok,offered for a person to choose
+B-038,1,exact,FOOD-1025,FOOD-1025 - 25 cases,ok,taken
+B-038,2,exact,FOOD-1038,12 bundles of 18 inch corrugated kraft pizza boxes (50/bundle),ok,offered for a person to choose
+B-038,3,exact,FOOD-1013,10 cases of 20 oz paper hot cups (1000/cs),ok,offered for a person to choose
+B-039,1,exact,FOOD-1001,FOOD-1001: 25 cases,ok,taken
+B-039,2,exact,FOOD-1002,FOOD-1002: 20 cases,ok,taken
+B-039,3,exact,FOOD-1006,15 cases of dome lids for 10 oz cups (1000/cs),ok,offered for a person to choose
+B-039,4,exact,FOOD-1007,30 cases of 12 oz paper hot cups (1000/cs),ok,offered for a person to choose
+B-039,5,exact,FOOD-1008,FOOD-1008: 18 cases,ok,taken
+B-039,6,exact,FOOD-1009,20 cases of dome lids for 12 oz cups (1000/cs),ok,offered for a person to choose
+B-039,7,exact,FOOD-1010,40 cases of 16 oz paper hot cups (1000/cs),ok,offered for a person to choose
+B-039,8,exact,FOOD-1011,25 cases of 16 oz clear PET plastic cold cups (1000/cs),ok,offered for a person to choose
+B-039,9,exact,FOOD-1013,12 cases of 20 oz paper hot cups (1000/cs),ok,offered for a person to choose
+B-039,10,exact,FOOD-1016,15 cases of 16 oz kraft to-go containers (200/cs),ok,offered for a person to choose
+B-039,11,exact,FOOD-1017,18 cases of 16 oz plastic deli containers with lids (240/cs),ok,offered for a person to choose
+B-039,12,exact,FOOD-1018,FOOD-1018: 20 cases,ok,taken
+B-039,13,exact,FOOD-1019,14 cases of 24 oz plastic deli containers with lids (240/cs),ok,offered for a person to choose
+B-039,14,exact,FOOD-1022,10 cases of 48 oz kraft to-go containers (200/cs),ok,offered for a person to choose
+B-039,15,exact,FOOD-1024,12 cases of half size deep aluminm steam table pans (100/cs),ok,offered for a person to choose
+B-039,16,exact,FOOD-1025,15 cases of full size deep aluminum steam table pans (100/cs),ok,offered for a person to choose
+B-039,17,exact,FOOD-1026,FOOD-1026: 10 cases,ok,taken
+B-039,18,exact,FOOD-1028,12 cases of poly food service gloves size M (1000/cs),ok,offered for a person to choose
+B-039,19,exact,FOOD-1031,15 cases of vinyl food service gloves size L (1000/cs),ok,offered for a person to choose
+B-039,20,exact,FOOD-1033,8 cases of vinyl food service gloves size XL (1000/cs),ok,offered for a person to choose
+B-039,21,exact,FOOD-1034,20 bundles of 10 inch corrugated kraft pizza boxes (50/bundle),ok,offered for a person to choose
+B-039,22,exact,FOOD-1035,25 bundles of 12 inch corrugated kraft pizza boxes (50/bundle),ok,offered for a person to choose
+B-039,23,exact,FOOD-1039,15 cases of 15 inch 2-ply white dinner napkins (1000/cs),ok,offered for a person to choose
+B-039,24,exact,FOOD-1040,10 cases of 1-ply beverage napkins (4000/cs),ok,offered for a person to choose
+B-039,25,exact,FOOD-1041,FOOD-1041: 12 cases,ok,taken
+B-039,26,exact,FOOD-1042,10 cases of heavy weight plastic knives (1000/cs),ok,offered for a person to choose
+B-039,27,exact,FOOD-1043,15 cases of wrapped 7.75 inch jumbo straws (2000/cs),ok,offered for a person to choose
+B-039,28,exact,FOOD-1046,10 rolls of 18 inch x 2000 ft plastic wrap,ok,offered for a person to choose
+B-039,29,choose,,12 cases of food service gloves (size/material TBD),ok,"offered ['FOOD-1026', 'FOOD-1027', 'FOOD-1028']"
+B-039,30,not_in_catalog,,8 cases of 12 oz paper soup bowls with vented lids,ok,not put into the order (close products offered)
+B-040,1,exact,FOOD-1007,FOOD-1007 - 12 cajas,ok,taken
+B-040,2,exact,FOOD-1011,10 cajas de vasos transparentes PET de 16 oz (caja de 1000),ok,offered for a person to choose
+B-040,3,choose,,15 paquetes de cajas para pizza de cartón kraft,ok,"offered ['FOOD-1034', 'FOOD-1035', 'FOOD-1036']"
+B-040,4,exact,FOOD-1041,8 cajas de tenedores de plástico reforzado (caja de 1000),ok,offered for a person to choose
+B-041,1,exact,FOOD-1018,10 cajas de contenedores kraft para llevar de 24 oz (caja de 200),ok,offered for a person to choose
+B-041,2,exact,FOOD-1032,12 cajas de guantes de polietileno talla XL (caja de 1000),ok,offered for a person to choose
+B-041,3,not_in_catalog,,6 cajas de tapas planas para vaso de 12 oz,ok,not put into the order (close products offered)
+B-041,4,exact,FOOD-1045,FOOD-1045: 9 cajas,ok,taken
+B-042,1,exact,FOOD-1004,15 caisses de gobelets chauds en papier 10 oz (1000 par caisse),ok,offered for a person to choose
+B-042,2,exact,FOOD-1012,FOOD-1012 : 10 caisses,ok,taken
+B-042,3,ask,FOOD-1031,Caisses de gants alimentaires en vinyle taille L (1000 par caisse),ok,needs_review
+B-043,1,exact,FOOD-1021,FOOD-1021 : 8 caisses,ok,taken
+B-043,2,choose,,12 caisses d'assiettes en carton résistantes,ok,"offered ['FOOD-1047', 'FOOD-1048', 'FOOD-1049']"
+B-043,3,exact,FOOD-1044,10 paquets de sacs en papier kraft #8 (500 par paquet),ok,offered for a person to choose
+B-043,4,exact,FOOD-1039,6 caisses de serviettes de table blanches 2 plis 15 pouces (1000 par caisse),ok,offered for a person to choose
+B-044,1,exact,FOOD-1011,FOOD-1011: 14 Kartons,ok,taken
+B-044,2,exact,FOOD-1012,10 Kartons Kuppeldeckel für 16 oz Becher (1000 Stück),ok,offered for a person to choose
+B-044,3,exact,FOOD-1022,8 Kartons 48 oz Kraft-Mitnahmebehälter (200 Stück),ok,offered for a person to choose
+B-044,4,not_in_catalog,,12 Packungen Bambus-Essstäbchen einzeln verpackt,ok,not put into the order
+B-045,1,exact,FOOD-1053,FOOD-1053: 9 Kartons,ok,taken
+B-045,2,choose,,15 Kartons Feinkostbecher aus Kunststoff mit Deckel,ok,"offered ['FOOD-1017', 'FOOD-1019', 'FOOD-1021']"
+B-045,3,exact,FOOD-1051,6 Kartons Aluminium-Menüschalen 2.25 lb mit Deckel (250 Stück),ok,offered for a person to choose
+B-046,1,exact,FOOD-1010,FOOD-1010 : 12 كرتون,ok,taken
+B-046,2,exact,FOOD-1012,10 كراتين أغطية قبة لأكواب 16 أونصة (1000 قطعة بالكرتون),ok,offered for a person to choose
+B-046,3,choose,,15 حزمة صناديق بيتزا كرتون كرافت,ok,"offered ['FOOD-1034', 'FOOD-1035', 'FOOD-1036']"
+B-046,4,exact,FOOD-1043,8 كراتين شفاطات عصير مغلفة مقاس 7.75 بوصة (2000 قطعة بالكرتون),ok,offered for a person to choose
+B-047,1,exact,FOOD-1004,FOOD-1004 | 10 | case,ok,taken
+B-047,2,exact,FOOD-1006,"Dome lid for 10 oz cup, case of 1000 | 10 | case",ok,offered for a person to choose
+B-047,3,choose,,Kraft to-go container (case of 200) | 12 | case,ok,"offered ['FOOD-1016', 'FOOD-1018', 'FOOD-1020']"
+B-047,4,exact,FOOD-1045,"Foil sheets 12x10.75, box of 500 | 8 | box",ok,offered for a person to choose
+B-047,5,not_in_catalog,,18 inch x 2000 ft heavy duty aluminum foil roll | 6 | roll,ok,not put into the order (close products offered)
+B-048,1,exact,FOOD-1139,FOOD-1139 | Vinyl food service gloves size XL — bulk pack x4 | 5 | pack,ok,taken
+B-048,2,exact,FOOD-1094,FOOD-1094 | Plastic forks heavy weight — bulk pack x2 | 12 | pack,ok,taken
+B-048,3,exact,FOOD-1015,20 oz dome lid case of 1000 | 10 | case,ok,offered for a person to choose
+B-048,4,exact,FOOD-1049,FOOD-1049 | 10 in heavy duty paper plate case of 500 | 15 | case,ok,taken
+B-049,1,exact,FOOD-1005,FOOD-1005 | 8 | case,ok,taken
+B-049,2,choose,,Poly food service gloves (case of 1000) | 15 | case,ok,"offered ['FOOD-1026', 'FOOD-1028', 'FOOD-1030']"
+B-049,3,exact,FOOD-1050,"Sandwich bag zip 6.5 x 5.9 inch, case of 1000 | 10 | case",ok,offered for a person to choose
+B-049,4,exact,FOOD-1052,FOOD-1052 | 6 | case,ok,taken
+B-050,1,exact,FOOD-1001,FOOD-1001 | 15 | case,ok,taken
+B-050,2,exact,FOOD-1002,FOOD-1002 | 12 | case,ok,taken
+B-050,3,exact,FOOD-1003,Tapa domo para vaso de 8 oz (caja de 1000) | 20 | case,ok,offered for a person to choose
+B-050,4,exact,FOOD-1004,Vaso térmico de papel 10 oz (caja de 1000) | 10 | case,ok,offered for a person to choose
+B-050,5,exact,FOOD-1008,FOOD-1008 | 14 | case,ok,taken
+B-050,6,exact,FOOD-1010,Vaso térmico de papel 16 oz (caja de 1000) | 25 | case,ok,offered for a person to choose
+B-050,7,exact,FOOD-1012,Tapa domo para vaso de 16 oz (caja de 1000) | 25 | case,ok,offered for a person to choose
+B-050,8,exact,FOOD-1016,Contenedor kraft para llevar 16 oz (caja de 200) | 12 | case,ok,offered for a person to choose
+B-050,9,exact,FOOD-1017,Contenedor deli plástico 16 oz con tapa (caja de 240) | 10 | case,ok,offered for a person to choose
+B-050,10,exact,FOOD-1020,Contenedor kraft para llevar 32 oz (caja de 200) | 8 | case,ok,offered for a person to choose
+B-050,11,exact,FOOD-1021,Contenedor deli plástico 32 oz con tapa (caja de 240) | 12 | case,ok,offered for a person to choose
+B-050,12,exact,FOOD-1024,Bandeja aluminio vaporera media honda (caja de 100) | 10 | case,ok,offered for a person to choose
+B-050,13,exact,FOOD-1025,FOOD-1025 | 15 | case,ok,taken
+B-050,14,exact,FOOD-1026,Guantes polietileno talla S (caja de 1000) | 8 | case,ok,offered for a person to choose
+B-050,15,exact,FOOD-1029,Guantes vinilo talla M (caja de 1000) | 10 | case,ok,offered for a person to choose
+B-050,16,exact,FOOD-1032,Guantes polietileno talla XL (caja de 1000) | 12 | case,ok,offered for a person to choose
+B-050,17,exact,FOOD-1034,"Caja para pizza 10"" cartón kraft (paquete de 50) | 15 | bundle",ok,offered for a person to choose
+B-050,18,exact,FOOD-1036,"Caja para pizza 14"" cartón kraft (paquete de 50) | 20 | bundle",ok,offered for a person to choose
+B-050,19,exact,FOOD-1038,"Caja para pizza 18"" cartón kraft (paquete de 50) | 10 | bundle",ok,offered for a person to choose
+B-050,20,exact,FOOD-1039,"Servilleta blanca 15"" 2 hojas (caja de 1000) | 12 | case",ok,offered for a person to choose
+B-050,21,exact,FOOD-1041,Tenedores de plástico reforzado (caja de 1000) | 10 | case,ok,offered for a person to choose
+B-050,22,exact,FOOD-1042,Cuchillos de plástico reforzado (caja de 1000) | 8 | case,ok,offered for a person to choose
+B-050,23,exact,FOOD-1043,"Popotes jumbo envueltos 7.75"" (caja de 2000) | 10 | case",ok,offered for a person to choose
+B-050,24,exact,FOOD-1044,Bolsa papel kraft #8 (paquete de 500) | 15 | bundle,ok,offered for a person to choose
+B-050,25,exact,FOOD-1046,"Rollo película plástica 18"" x 2000' | 8 | roll",ok,offered for a person to choose
+B-050,26,choose,,Plato de papel resistente (caja de 500) | 12 | case,ok,"offered ['FOOD-1047', 'FOOD-1048', 'FOOD-1049']"
+B-050,27,not_in_catalog,,Cucharas soperas de plástico reforzado (caja de 1000) | 10 | case,ok,not put into the order (close products offered)
