@@ -1,0 +1,161 @@
+sku,name,category,unit,list_price,stock
+FOOD-1001,"Paper hot cup 8 oz, case of 1000",Cups,case,65.60,200
+FOOD-1002,"Plastic cold cup 8 oz clear PET, case of 1000",Cups,case,72.80,200
+FOOD-1003,"Dome lid for 8 oz cup, case of 1000",Lids,case,35.20,12
+FOOD-1004,"Paper hot cup 10 oz, case of 1000",Cups,case,70.00,40
+FOOD-1005,"Plastic cold cup 10 oz clear PET, case of 1000",Cups,case,78.00,12
+FOOD-1006,"Dome lid for 10 oz cup, case of 1000",Lids,case,37.00,90
+FOOD-1007,"Paper hot cup 12 oz, case of 1000",Cups,case,74.40,120
+FOOD-1008,"Plastic cold cup 12 oz clear PET, case of 1000",Cups,case,83.20,200
+FOOD-1009,"Dome lid for 12 oz cup, case of 1000",Lids,case,38.80,90
+FOOD-1010,"Paper hot cup 16 oz, case of 1000",Cups,case,83.20,500
+FOOD-1011,"Plastic cold cup 16 oz clear PET, case of 1000",Cups,case,93.60,2000
+FOOD-1012,"Dome lid for 16 oz cup, case of 1000",Lids,case,42.40,200
+FOOD-1013,"Paper hot cup 20 oz, case of 1000",Cups,case,92.00,40
+FOOD-1014,"Plastic cold cup 20 oz clear PET, case of 1000",Cups,case,104.00,12
+FOOD-1015,"Dome lid for 20 oz cup, case of 1000",Lids,case,46.00,90
+FOOD-1016,"Kraft to-go container 16 oz, case of 200",Containers,case,43.60,120
+FOOD-1017,"Plastic deli container 16 oz with lid, case of 240",Containers,case,49.20,200
+FOOD-1018,"Kraft to-go container 24 oz, case of 200",Containers,case,48.40,40
+FOOD-1019,"Plastic deli container 24 oz with lid, case of 240",Containers,case,54.80,1200
+FOOD-1020,"Kraft to-go container 32 oz, case of 200",Containers,case,53.20,12
+FOOD-1021,"Plastic deli container 32 oz with lid, case of 240",Containers,case,60.40,60
+FOOD-1022,"Kraft to-go container 48 oz, case of 200",Containers,case,62.80,350
+FOOD-1023,"Plastic deli container 48 oz with lid, case of 240",Containers,case,71.60,90
+FOOD-1024,"Aluminum steam table pan half size deep, case of 100",Pans,case,42.00,40
+FOOD-1025,"Aluminum steam table pan full size deep, case of 100",Pans,case,58.00,1200
+FOOD-1026,"Poly food service gloves size S, case of 1000",Gloves,case,18.00,350
+FOOD-1027,"Vinyl food service gloves size S, case of 1000",Gloves,case,38.00,40
+FOOD-1028,"Poly food service gloves size M, case of 1000",Gloves,case,18.00,350
+FOOD-1029,"Vinyl food service gloves size M, case of 1000",Gloves,case,38.00,90
+FOOD-1030,"Poly food service gloves size L, case of 1000",Gloves,case,18.00,200
+FOOD-1031,"Vinyl food service gloves size L, case of 1000",Gloves,case,38.00,2000
+FOOD-1032,"Poly food service gloves size XL, case of 1000",Gloves,case,18.00,800
+FOOD-1033,"Vinyl food service gloves size XL, case of 1000",Gloves,case,38.00,120
+FOOD-1034,"Pizza box 10"" corrugated kraft, bundle of 50",Boxes,bundle,25.00,200
+FOOD-1035,"Pizza box 12"" corrugated kraft, bundle of 50",Boxes,bundle,27.20,200
+FOOD-1036,"Pizza box 14"" corrugated kraft, bundle of 50",Boxes,bundle,29.40,60
+FOOD-1037,"Pizza box 16"" corrugated kraft, bundle of 50",Boxes,bundle,31.60,12
+FOOD-1038,"Pizza box 18"" corrugated kraft, bundle of 50",Boxes,bundle,33.80,60
+FOOD-1039,"Dinner napkin 15"" 2-ply white, case of 1000",Napkins,case,39.00,120
+FOOD-1040,"Beverage napkin 1-ply, case of 4000",Napkins,case,33.00,24
+FOOD-1041,"Plastic forks heavy weight, case of 1000",Cutlery,case,24.00,1200
+FOOD-1042,"Plastic knives heavy weight, case of 1000",Cutlery,case,24.00,60
+FOOD-1043,"Wrapped straws 7.75"" jumbo, case of 2000",Straws,case,21.00,120
+FOOD-1044,"Kraft paper bag #8, bundle of 500",Bags,bundle,29.00,1200
+FOOD-1045,"Foil sheets 12x10.75, box of 500",Foil,box,26.00,1200
+FOOD-1046,"Plastic wrap 18"" x 2000', roll",Foil,roll,22.00,350
+FOOD-1047,"Paper plate 6 inch heavy duty, case of 500",Plates,case,18.00,1200
+FOOD-1048,"Paper plate 9 inch heavy duty, case of 500",Plates,case,26.00,40
+FOOD-1049,"Paper plate 10 inch heavy duty, case of 500",Plates,case,31.00,40
+FOOD-1050,"Sandwich bag zip 6.5 x 5.9 inch, case of 1000",Bags,case,24.00,200
+FOOD-1051,"Aluminum foil container 2.25 lb with lid, case of 250",Containers,case,61.00,40
+FOOD-1052,"Hairnet nylon black, case of 1000",Gloves,case,19.00,200
+FOOD-1053,"Portion cup 2 oz with lid, case of 2500",Cups,case,49.00,60
+FOOD-1054,"Paper hot cup 8 oz, case of 1000 — bulk pack x2",Cups,pack,128.05,500
+FOOD-1055,"Plastic cold cup 8 oz clear PET, case of 1000 — bulk pack x2",Cups,pack,142.11,24
+FOOD-1056,"Dome lid for 8 oz cup, case of 1000 — bulk pack x2",Lids,pack,68.71,500
+FOOD-1057,"Paper hot cup 10 oz, case of 1000 — bulk pack x2",Cups,pack,136.64,120
+FOOD-1058,"Plastic cold cup 10 oz clear PET, case of 1000 — bulk pack x2",Cups,pack,152.26,12
+FOOD-1059,"Dome lid for 10 oz cup, case of 1000 — bulk pack x2",Lids,pack,72.22,24
+FOOD-1060,"Paper hot cup 12 oz, case of 1000 — bulk pack x2",Cups,pack,145.23,90
+FOOD-1061,"Plastic cold cup 12 oz clear PET, case of 1000 — bulk pack x2",Cups,pack,162.41,200
+FOOD-1062,"Dome lid for 12 oz cup, case of 1000 — bulk pack x2",Lids,pack,75.74,120
+FOOD-1063,"Paper hot cup 16 oz, case of 1000 — bulk pack x2",Cups,pack,162.41,2000
+FOOD-1064,"Plastic cold cup 16 oz clear PET, case of 1000 — bulk pack x2",Cups,pack,182.71,60
+FOOD-1065,"Dome lid for 16 oz cup, case of 1000 — bulk pack x2",Lids,pack,82.76,24
+FOOD-1066,"Paper hot cup 20 oz, case of 1000 — bulk pack x2",Cups,pack,179.58,40
+FOOD-1067,"Plastic cold cup 20 oz clear PET, case of 1000 — bulk pack x2",Cups,pack,203.01,90
+FOOD-1068,"Dome lid for 20 oz cup, case of 1000 — bulk pack x2",Lids,pack,89.79,0
+FOOD-1069,"Kraft to-go container 16 oz, case of 200 — bulk pack x2",Containers,pack,85.11,500
+FOOD-1070,"Plastic deli container 16 oz with lid, case of 240 — bulk pack x2",Containers,pack,96.04,350
+FOOD-1071,"Kraft to-go container 24 oz, case of 200 — bulk pack x2",Containers,pack,94.48,90
+FOOD-1072,"Plastic deli container 24 oz with lid, case of 240 — bulk pack x2",Containers,pack,106.97,1200
+FOOD-1073,"Kraft to-go container 32 oz, case of 200 — bulk pack x2",Containers,pack,103.85,120
+FOOD-1074,"Plastic deli container 32 oz with lid, case of 240 — bulk pack x2",Containers,pack,117.90,800
+FOOD-1075,"Kraft to-go container 48 oz, case of 200 — bulk pack x2",Containers,pack,122.59,350
+FOOD-1076,"Plastic deli container 48 oz with lid, case of 240 — bulk pack x2",Containers,pack,139.76,90
+FOOD-1077,"Aluminum steam table pan half size deep, case of 100 — bulk pack x2",Pans,pack,81.98,40
+FOOD-1078,"Aluminum steam table pan full size deep, case of 100 — bulk pack x2",Pans,pack,113.22,800
+FOOD-1079,"Poly food service gloves size S, case of 1000 — bulk pack x2",Gloves,pack,35.14,60
+FOOD-1080,"Vinyl food service gloves size S, case of 1000 — bulk pack x2",Gloves,pack,74.18,24
+FOOD-1081,"Poly food service gloves size M, case of 1000 — bulk pack x2",Gloves,pack,35.14,40
+FOOD-1082,"Vinyl food service gloves size M, case of 1000 — bulk pack x2",Gloves,pack,74.18,90
+FOOD-1083,"Poly food service gloves size L, case of 1000 — bulk pack x2",Gloves,pack,35.14,24
+FOOD-1084,"Vinyl food service gloves size L, case of 1000 — bulk pack x2",Gloves,pack,74.18,40
+FOOD-1085,"Poly food service gloves size XL, case of 1000 — bulk pack x2",Gloves,pack,35.14,800
+FOOD-1086,"Vinyl food service gloves size XL, case of 1000 — bulk pack x2",Gloves,pack,74.18,24
+FOOD-1087,"Pizza box 10"" corrugated kraft, bundle of 50 — bulk pack x2",Boxes,pack,48.80,2000
+FOOD-1088,"Pizza box 12"" corrugated kraft, bundle of 50 — bulk pack x2",Boxes,pack,53.09,90
+FOOD-1089,"Pizza box 14"" corrugated kraft, bundle of 50 — bulk pack x2",Boxes,pack,57.39,350
+FOOD-1090,"Pizza box 16"" corrugated kraft, bundle of 50 — bulk pack x2",Boxes,pack,61.68,120
+FOOD-1091,"Pizza box 18"" corrugated kraft, bundle of 50 — bulk pack x2",Boxes,pack,65.98,200
+FOOD-1092,"Dinner napkin 15"" 2-ply white, case of 1000 — bulk pack x2",Napkins,pack,76.13,90
+FOOD-1093,"Beverage napkin 1-ply, case of 4000 — bulk pack x2",Napkins,pack,64.42,0
+FOOD-1094,"Plastic forks heavy weight, case of 1000 — bulk pack x2",Cutlery,pack,46.85,500
+FOOD-1095,"Plastic knives heavy weight, case of 1000 — bulk pack x2",Cutlery,pack,46.85,200
+FOOD-1096,"Wrapped straws 7.75"" jumbo, case of 2000 — bulk pack x2",Straws,pack,40.99,350
+FOOD-1097,"Kraft paper bag #8, bundle of 500 — bulk pack x2",Bags,pack,56.61,24
+FOOD-1098,"Foil sheets 12x10.75, box of 500 — bulk pack x2",Foil,pack,50.75,350
+FOOD-1099,"Plastic wrap 18"" x 2000', roll — bulk pack x2",Foil,pack,42.94,60
+FOOD-1100,"Paper plate 6 inch heavy duty, case of 500 — bulk pack x2",Plates,pack,35.14,40
+FOOD-1101,"Paper plate 9 inch heavy duty, case of 500 — bulk pack x2",Plates,pack,50.75,500
+FOOD-1102,"Paper plate 10 inch heavy duty, case of 500 — bulk pack x2",Plates,pack,60.51,40
+FOOD-1103,"Sandwich bag zip 6.5 x 5.9 inch, case of 1000 — bulk pack x2",Bags,pack,46.85,24
+FOOD-1104,"Aluminum foil container 2.25 lb with lid, case of 250 — bulk pack x2",Containers,pack,119.07,1200
+FOOD-1105,"Hairnet nylon black, case of 1000 — bulk pack x2",Gloves,pack,37.09,40
+FOOD-1106,"Portion cup 2 oz with lid, case of 2500 — bulk pack x2",Cups,pack,95.65,2000
+FOOD-1107,"Paper hot cup 8 oz, case of 1000 — bulk pack x4",Cups,pack,249.80,2000
+FOOD-1108,"Plastic cold cup 8 oz clear PET, case of 1000 — bulk pack x4",Cups,pack,277.22,60
+FOOD-1109,"Dome lid for 8 oz cup, case of 1000 — bulk pack x4",Lids,pack,134.04,40
+FOOD-1110,"Paper hot cup 10 oz, case of 1000 — bulk pack x4",Cups,pack,266.56,200
+FOOD-1111,"Plastic cold cup 10 oz clear PET, case of 1000 — bulk pack x4",Cups,pack,297.02,120
+FOOD-1112,"Dome lid for 10 oz cup, case of 1000 — bulk pack x4",Lids,pack,140.90,12
+FOOD-1113,"Paper hot cup 12 oz, case of 1000 — bulk pack x4",Cups,pack,283.32,0
+FOOD-1114,"Plastic cold cup 12 oz clear PET, case of 1000 — bulk pack x4",Cups,pack,316.83,800
+FOOD-1115,"Dome lid for 12 oz cup, case of 1000 — bulk pack x4",Lids,pack,147.75,350
+FOOD-1116,"Paper hot cup 16 oz, case of 1000 — bulk pack x4",Cups,pack,316.83,2000
+FOOD-1117,"Plastic cold cup 16 oz clear PET, case of 1000 — bulk pack x4",Cups,pack,356.43,500
+FOOD-1118,"Dome lid for 16 oz cup, case of 1000 — bulk pack x4",Lids,pack,161.46,120
+FOOD-1119,"Paper hot cup 20 oz, case of 1000 — bulk pack x4",Cups,pack,350.34,200
+FOOD-1120,"Plastic cold cup 20 oz clear PET, case of 1000 — bulk pack x4",Cups,pack,396.03,60
+FOOD-1121,"Dome lid for 20 oz cup, case of 1000 — bulk pack x4",Lids,pack,175.17,800
+FOOD-1122,"Kraft to-go container 16 oz, case of 200 — bulk pack x4",Containers,pack,166.03,120
+FOOD-1123,"Plastic deli container 16 oz with lid, case of 240 — bulk pack x4",Containers,pack,187.35,24
+FOOD-1124,"Kraft to-go container 24 oz, case of 200 — bulk pack x4",Containers,pack,184.31,120
+FOOD-1125,"Plastic deli container 24 oz with lid, case of 240 — bulk pack x4",Containers,pack,208.68,500
+FOOD-1126,"Kraft to-go container 32 oz, case of 200 — bulk pack x4",Containers,pack,202.59,12
+FOOD-1127,"Plastic deli container 32 oz with lid, case of 240 — bulk pack x4",Containers,pack,230.00,800
+FOOD-1128,"Kraft to-go container 48 oz, case of 200 — bulk pack x4",Containers,pack,239.14,500
+FOOD-1129,"Plastic deli container 48 oz with lid, case of 240 — bulk pack x4",Containers,pack,272.65,90
+FOOD-1130,"Aluminum steam table pan half size deep, case of 100 — bulk pack x4",Pans,pack,159.94,12
+FOOD-1131,"Aluminum steam table pan full size deep, case of 100 — bulk pack x4",Pans,pack,220.86,120
+FOOD-1132,"Poly food service gloves size S, case of 1000 — bulk pack x4",Gloves,pack,68.54,90
+FOOD-1133,"Vinyl food service gloves size S, case of 1000 — bulk pack x4",Gloves,pack,144.70,40
+FOOD-1134,"Poly food service gloves size M, case of 1000 — bulk pack x4",Gloves,pack,68.54,500
+FOOD-1135,"Vinyl food service gloves size M, case of 1000 — bulk pack x4",Gloves,pack,144.70,60
+FOOD-1136,"Poly food service gloves size L, case of 1000 — bulk pack x4",Gloves,pack,68.54,350
+FOOD-1137,"Vinyl food service gloves size L, case of 1000 — bulk pack x4",Gloves,pack,144.70,200
+FOOD-1138,"Poly food service gloves size XL, case of 1000 — bulk pack x4",Gloves,pack,68.54,90
+FOOD-1139,"Vinyl food service gloves size XL, case of 1000 — bulk pack x4",Gloves,pack,144.70,0
+FOOD-1140,"Pizza box 10"" corrugated kraft, bundle of 50 — bulk pack x4",Boxes,pack,95.20,1200
+FOOD-1141,"Pizza box 12"" corrugated kraft, bundle of 50 — bulk pack x4",Boxes,pack,103.58,40
+FOOD-1142,"Pizza box 14"" corrugated kraft, bundle of 50 — bulk pack x4",Boxes,pack,111.96,90
+FOOD-1143,"Pizza box 16"" corrugated kraft, bundle of 50 — bulk pack x4",Boxes,pack,120.33,24
+FOOD-1144,"Pizza box 18"" corrugated kraft, bundle of 50 — bulk pack x4",Boxes,pack,128.71,60
+FOOD-1145,"Dinner napkin 15"" 2-ply white, case of 1000 — bulk pack x4",Napkins,pack,148.51,24
+FOOD-1146,"Beverage napkin 1-ply, case of 4000 — bulk pack x4",Napkins,pack,125.66,800
+FOOD-1147,"Plastic forks heavy weight, case of 1000 — bulk pack x4",Cutlery,pack,91.39,24
+FOOD-1148,"Plastic knives heavy weight, case of 1000 — bulk pack x4",Cutlery,pack,91.39,40
+FOOD-1149,"Wrapped straws 7.75"" jumbo, case of 2000 — bulk pack x4",Straws,pack,79.97,1200
+FOOD-1150,"Kraft paper bag #8, bundle of 500 — bulk pack x4",Bags,pack,110.43,120
+FOOD-1151,"Foil sheets 12x10.75, box of 500 — bulk pack x4",Foil,pack,99.01,12
+FOOD-1152,"Plastic wrap 18"" x 2000', roll — bulk pack x4",Foil,pack,83.78,12
+FOOD-1153,"Paper plate 6 inch heavy duty, case of 500 — bulk pack x4",Plates,pack,68.54,350
+FOOD-1154,"Paper plate 9 inch heavy duty, case of 500 — bulk pack x4",Plates,pack,99.01,200
+FOOD-1155,"Paper plate 10 inch heavy duty, case of 500 — bulk pack x4",Plates,pack,118.05,120
+FOOD-1156,"Sandwich bag zip 6.5 x 5.9 inch, case of 1000 — bulk pack x4",Bags,pack,91.39,12
+FOOD-1157,"Aluminum foil container 2.25 lb with lid, case of 250 — bulk pack x4",Containers,pack,232.29,90
+FOOD-1158,"Hairnet nylon black, case of 1000 — bulk pack x4",Gloves,pack,72.35,800
+FOOD-1159,"Portion cup 2 oz with lid, case of 2500 — bulk pack x4",Cups,pack,186.59,24
+FOOD-1160,"Paper hot cup 8 oz, case of 1000 — bulk pack x6",Cups,pack,365.26,500
