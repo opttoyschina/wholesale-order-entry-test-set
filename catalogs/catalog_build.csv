@@ -1,0 +1,161 @@
+sku,name,category,unit,list_price,stock
+BLD-1001,Lumber 2x4 x 8' SPF #2 kiln dried,Lumber,each,4.10,120
+BLD-1002,Lumber 2x4 x 10' SPF #2 kiln dried,Lumber,each,5.12,800
+BLD-1003,Lumber 2x4 x 12' SPF #2 kiln dried,Lumber,each,6.15,500
+BLD-1004,Lumber 2x4 x 16' SPF #2 kiln dried,Lumber,each,8.20,500
+BLD-1005,Lumber 2x6 x 8' SPF #2 kiln dried,Lumber,each,6.20,40
+BLD-1006,Lumber 2x6 x 10' SPF #2 kiln dried,Lumber,each,7.75,500
+BLD-1007,Lumber 2x6 x 12' SPF #2 kiln dried,Lumber,each,9.30,24
+BLD-1008,Lumber 2x6 x 16' SPF #2 kiln dried,Lumber,each,12.40,90
+BLD-1009,Lumber 2x8 x 8' SPF #2 kiln dried,Lumber,each,8.60,800
+BLD-1010,Lumber 2x8 x 10' SPF #2 kiln dried,Lumber,each,10.75,200
+BLD-1011,Lumber 2x8 x 12' SPF #2 kiln dried,Lumber,each,12.90,120
+BLD-1012,Lumber 2x8 x 16' SPF #2 kiln dried,Lumber,each,17.20,90
+BLD-1013,Lumber 2x10 x 8' SPF #2 kiln dried,Lumber,each,11.40,200
+BLD-1014,Lumber 2x10 x 10' SPF #2 kiln dried,Lumber,each,14.25,500
+BLD-1015,Lumber 2x10 x 12' SPF #2 kiln dried,Lumber,each,17.10,120
+BLD-1016,Lumber 2x10 x 16' SPF #2 kiln dried,Lumber,each,22.80,1200
+BLD-1017,Lumber 4x4 x 8' SPF #2 kiln dried,Lumber,each,10.90,500
+BLD-1018,Lumber 4x4 x 10' SPF #2 kiln dried,Lumber,each,13.62,60
+BLD-1019,Lumber 4x4 x 12' SPF #2 kiln dried,Lumber,each,16.35,350
+BLD-1020,Lumber 4x4 x 16' SPF #2 kiln dried,Lumber,each,21.80,200
+BLD-1021,"Plywood 1/2"" 4x8 CDX sheathing",Panels,sheet,38.00,200
+BLD-1022,"Plywood 5/8"" 4x8 CDX sheathing",Panels,sheet,44.00,12
+BLD-1023,"Plywood 3/4"" 4x8 CDX sheathing",Panels,sheet,52.00,90
+BLD-1024,"Drywall 1/2"" 4x8 regular gypsum board",Drywall,sheet,13.90,0
+BLD-1025,"Drywall 1/2"" 4x12 regular gypsum board",Drywall,sheet,19.80,12
+BLD-1026,"Drywall 5/8"" 4x8 regular gypsum board",Drywall,sheet,16.40,90
+BLD-1027,"Drywall 5/8"" 4x12 regular gypsum board",Drywall,sheet,23.10,120
+BLD-1028,"Drywall screws #6 x 1-1/4"" coarse thread, 5 lb box",Fasteners,box,29.00,200
+BLD-1029,"Deck screws #10 x 1-1/4"" exterior coated, 5 lb box",Fasteners,box,36.00,1200
+BLD-1030,"Drywall screws #6 x 1-5/8"" coarse thread, 5 lb box",Fasteners,box,29.00,500
+BLD-1031,"Deck screws #10 x 1-5/8"" exterior coated, 5 lb box",Fasteners,box,36.00,60
+BLD-1032,"Drywall screws #6 x 2"" coarse thread, 5 lb box",Fasteners,box,25.00,90
+BLD-1033,"Deck screws #10 x 2"" exterior coated, 5 lb box",Fasteners,box,32.00,800
+BLD-1034,"Drywall screws #6 x 2-1/2"" coarse thread, 5 lb box",Fasteners,box,29.00,1200
+BLD-1035,"Deck screws #10 x 2-1/2"" exterior coated, 5 lb box",Fasteners,box,36.00,350
+BLD-1036,"Drywall screws #6 x 3"" coarse thread, 5 lb box",Fasteners,box,25.00,2000
+BLD-1037,"Deck screws #10 x 3"" exterior coated, 5 lb box",Fasteners,box,32.00,0
+BLD-1038,Concrete mix 80 lb bag,Concrete,bag,6.40,0
+BLD-1039,Mortar mix type S 80 lb bag,Concrete,bag,8.90,800
+BLD-1040,"Asphalt shingles architectural, bundle",Roofing,bundle,38.00,120
+BLD-1041,"Roofing felt #15, 4 sq roll",Roofing,roll,24.00,200
+BLD-1042,Rebar #3 x 20' grade 60,Concrete,each,7.90,0
+BLD-1043,Rebar #4 x 20' grade 60,Concrete,each,11.20,500
+BLD-1044,Rebar #5 x 20' grade 60,Concrete,each,17.60,120
+BLD-1045,"PVC pipe 1/2"" schedule 40 x 10'",Plumbing,each,2.90,24
+BLD-1046,"PVC pipe 3/4"" schedule 40 x 10'",Plumbing,each,3.80,1200
+BLD-1047,"PVC pipe 1"" schedule 40 x 10'",Plumbing,each,5.20,40
+BLD-1048,"PVC pipe 2"" schedule 40 x 10'",Plumbing,each,11.40,800
+BLD-1049,"PVC pipe 4"" schedule 40 x 10'",Plumbing,each,26.00,12
+BLD-1050,"Fiberglass insulation R13 batts, bag",Insulation,bag,52.00,800
+BLD-1051,"Fiberglass insulation R19 batts, bag",Insulation,bag,64.00,1200
+BLD-1052,"Fiberglass insulation R30 batts, bag",Insulation,bag,78.00,40
+BLD-1053,"Framing nails 8d vinyl coated, 50 lb box",Fasteners,box,42.00,90
+BLD-1054,"Framing nails 10d vinyl coated, 50 lb box",Fasteners,box,44.00,200
+BLD-1055,"Framing nails 16d vinyl coated, 50 lb box",Fasteners,box,46.00,40
+BLD-1056,"Concrete wedge anchor 1/4 inch x 2-1/4 inch zinc, box of 50",Anchors,box,14.00,800
+BLD-1057,"Concrete wedge anchor 1/4 inch x 3-3/4 inch zinc, box of 50",Anchors,box,14.00,2000
+BLD-1058,"Concrete wedge anchor 3/8 inch x 2-1/4 inch zinc, box of 50",Anchors,box,18.00,1200
+BLD-1059,"Concrete wedge anchor 3/8 inch x 3-3/4 inch zinc, box of 50",Anchors,box,18.00,60
+BLD-1060,"Concrete wedge anchor 1/2 inch x 2-1/4 inch zinc, box of 50",Anchors,box,23.00,24
+BLD-1061,"Concrete wedge anchor 1/2 inch x 3-3/4 inch zinc, box of 50",Anchors,box,23.00,2000
+BLD-1062,"Door hinge 3.5 inch satin nickel, pack of 3",Hardware,pack,8.90,200
+BLD-1063,"Door hinge 4 inch black, pack of 3",Hardware,pack,10.40,24
+BLD-1064,"Paint roller 9 inch, 3/8 inch nap, pack of 6",Paint,pack,17.50,12
+BLD-1065,"Paint brush 2 inch angled, pack of 12",Paint,pack,21.00,800
+BLD-1066,"Silicone caulk clear 10.1 oz, case of 12",Sealants,case,46.00,500
+BLD-1067,"Construction adhesive 10 oz, case of 24",Sealants,case,69.00,60
+BLD-1068,"PVC elbow 90 degree 1/2 inch schedule 40, bag of 10",Plumbing,bag,6.00,24
+BLD-1069,"PVC tee 1/2 inch schedule 40, bag of 10",Plumbing,bag,7.20,40
+BLD-1070,"PVC elbow 90 degree 3/4 inch schedule 40, bag of 10",Plumbing,bag,9.00,200
+BLD-1071,"PVC tee 3/4 inch schedule 40, bag of 10",Plumbing,bag,10.80,800
+BLD-1072,"PVC elbow 90 degree 1 inch schedule 40, bag of 10",Plumbing,bag,14.00,120
+BLD-1073,"PVC tee 1 inch schedule 40, bag of 10",Plumbing,bag,16.80,12
+BLD-1074,"PVC elbow 90 degree 2 inch schedule 40, bag of 10",Plumbing,bag,32.00,12
+BLD-1075,"PVC tee 2 inch schedule 40, bag of 10",Plumbing,bag,38.40,40
+BLD-1076,Lumber 2x4 x 8' SPF #2 kiln dried — bulk pack x2,Lumber,pack,8.00,200
+BLD-1077,Lumber 2x4 x 10' SPF #2 kiln dried — bulk pack x2,Lumber,pack,9.99,120
+BLD-1078,Lumber 2x4 x 12' SPF #2 kiln dried — bulk pack x2,Lumber,pack,12.00,2000
+BLD-1079,Lumber 2x4 x 16' SPF #2 kiln dried — bulk pack x2,Lumber,pack,16.01,12
+BLD-1080,Lumber 2x6 x 8' SPF #2 kiln dried — bulk pack x2,Lumber,pack,12.10,500
+BLD-1081,Lumber 2x6 x 10' SPF #2 kiln dried — bulk pack x2,Lumber,pack,15.13,200
+BLD-1082,Lumber 2x6 x 12' SPF #2 kiln dried — bulk pack x2,Lumber,pack,18.15,2000
+BLD-1083,Lumber 2x6 x 16' SPF #2 kiln dried — bulk pack x2,Lumber,pack,24.20,350
+BLD-1084,Lumber 2x8 x 8' SPF #2 kiln dried — bulk pack x2,Lumber,pack,16.79,2000
+BLD-1085,Lumber 2x8 x 10' SPF #2 kiln dried — bulk pack x2,Lumber,pack,20.98,200
+BLD-1086,Lumber 2x8 x 12' SPF #2 kiln dried — bulk pack x2,Lumber,pack,25.18,120
+BLD-1087,Lumber 2x8 x 16' SPF #2 kiln dried — bulk pack x2,Lumber,pack,33.57,350
+BLD-1088,Lumber 2x10 x 8' SPF #2 kiln dried — bulk pack x2,Lumber,pack,22.25,500
+BLD-1089,Lumber 2x10 x 10' SPF #2 kiln dried — bulk pack x2,Lumber,pack,27.82,800
+BLD-1090,Lumber 2x10 x 12' SPF #2 kiln dried — bulk pack x2,Lumber,pack,33.38,12
+BLD-1091,Lumber 2x10 x 16' SPF #2 kiln dried — bulk pack x2,Lumber,pack,44.51,12
+BLD-1092,Lumber 4x4 x 8' SPF #2 kiln dried — bulk pack x2,Lumber,pack,21.28,200
+BLD-1093,Lumber 4x4 x 10' SPF #2 kiln dried — bulk pack x2,Lumber,pack,26.59,24
+BLD-1094,Lumber 4x4 x 12' SPF #2 kiln dried — bulk pack x2,Lumber,pack,31.92,2000
+BLD-1095,Lumber 4x4 x 16' SPF #2 kiln dried — bulk pack x2,Lumber,pack,42.55,12
+BLD-1096,"Plywood 1/2"" 4x8 CDX sheathing — bulk pack x2",Panels,pack,74.18,24
+BLD-1097,"Plywood 5/8"" 4x8 CDX sheathing — bulk pack x2",Panels,pack,85.89,12
+BLD-1098,"Plywood 3/4"" 4x8 CDX sheathing — bulk pack x2",Panels,pack,101.50,24
+BLD-1099,"Drywall 1/2"" 4x8 regular gypsum board — bulk pack x2",Drywall,pack,27.13,350
+BLD-1100,"Drywall 1/2"" 4x12 regular gypsum board — bulk pack x2",Drywall,pack,38.65,90
+BLD-1101,"Drywall 5/8"" 4x8 regular gypsum board — bulk pack x2",Drywall,pack,32.01,500
+BLD-1102,"Drywall 5/8"" 4x12 regular gypsum board — bulk pack x2",Drywall,pack,45.09,60
+BLD-1103,"Drywall screws #6 x 1-1/4"" coarse thread, 5 lb box — bulk pack x2",Fasteners,pack,56.61,200
+BLD-1104,"Deck screws #10 x 1-1/4"" exterior coated, 5 lb box — bulk pack x2",Fasteners,pack,70.27,500
+BLD-1105,"Drywall screws #6 x 1-5/8"" coarse thread, 5 lb box — bulk pack x2",Fasteners,pack,56.61,40
+BLD-1106,"Deck screws #10 x 1-5/8"" exterior coated, 5 lb box — bulk pack x2",Fasteners,pack,70.27,2000
+BLD-1107,"Drywall screws #6 x 2"" coarse thread, 5 lb box — bulk pack x2",Fasteners,pack,48.80,40
+BLD-1108,"Deck screws #10 x 2"" exterior coated, 5 lb box — bulk pack x2",Fasteners,pack,62.46,800
+BLD-1109,"Drywall screws #6 x 2-1/2"" coarse thread, 5 lb box — bulk pack x2",Fasteners,pack,56.61,2000
+BLD-1110,"Deck screws #10 x 2-1/2"" exterior coated, 5 lb box — bulk pack x2",Fasteners,pack,70.27,2000
+BLD-1111,"Drywall screws #6 x 3"" coarse thread, 5 lb box — bulk pack x2",Fasteners,pack,48.80,90
+BLD-1112,"Deck screws #10 x 3"" exterior coated, 5 lb box — bulk pack x2",Fasteners,pack,62.46,200
+BLD-1113,Concrete mix 80 lb bag — bulk pack x2,Concrete,pack,12.49,120
+BLD-1114,Mortar mix type S 80 lb bag — bulk pack x2,Concrete,pack,17.37,2000
+BLD-1115,"Asphalt shingles architectural, bundle — bulk pack x2",Roofing,pack,74.18,800
+BLD-1116,"Roofing felt #15, 4 sq roll — bulk pack x2",Roofing,pack,46.85,24
+BLD-1117,Rebar #3 x 20' grade 60 — bulk pack x2,Concrete,pack,15.42,12
+BLD-1118,Rebar #4 x 20' grade 60 — bulk pack x2,Concrete,pack,21.86,1200
+BLD-1119,Rebar #5 x 20' grade 60 — bulk pack x2,Concrete,pack,34.36,60
+BLD-1120,"PVC pipe 1/2"" schedule 40 x 10' — bulk pack x2",Plumbing,pack,5.66,800
+BLD-1121,"PVC pipe 3/4"" schedule 40 x 10' — bulk pack x2",Plumbing,pack,7.42,12
+BLD-1122,"PVC pipe 1"" schedule 40 x 10' — bulk pack x2",Plumbing,pack,10.15,24
+BLD-1123,"PVC pipe 2"" schedule 40 x 10' — bulk pack x2",Plumbing,pack,22.25,90
+BLD-1124,"PVC pipe 4"" schedule 40 x 10' — bulk pack x2",Plumbing,pack,50.75,1200
+BLD-1125,"Fiberglass insulation R13 batts, bag — bulk pack x2",Insulation,pack,101.50,200
+BLD-1126,"Fiberglass insulation R19 batts, bag — bulk pack x2",Insulation,pack,124.93,800
+BLD-1127,"Fiberglass insulation R30 batts, bag — bulk pack x2",Insulation,pack,152.26,24
+BLD-1128,"Framing nails 8d vinyl coated, 50 lb box — bulk pack x2",Fasteners,pack,81.98,350
+BLD-1129,"Framing nails 10d vinyl coated, 50 lb box — bulk pack x2",Fasteners,pack,85.89,2000
+BLD-1130,"Framing nails 16d vinyl coated, 50 lb box — bulk pack x2",Fasteners,pack,89.79,350
+BLD-1131,"Concrete wedge anchor 1/4 inch x 2-1/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,27.33,90
+BLD-1132,"Concrete wedge anchor 1/4 inch x 3-3/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,27.33,1200
+BLD-1133,"Concrete wedge anchor 3/8 inch x 2-1/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,35.14,350
+BLD-1134,"Concrete wedge anchor 3/8 inch x 3-3/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,35.14,1200
+BLD-1135,"Concrete wedge anchor 1/2 inch x 2-1/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,44.90,2000
+BLD-1136,"Concrete wedge anchor 1/2 inch x 3-3/4 inch zinc, box of 50 — bulk pack x2",Anchors,pack,44.90,1200
+BLD-1137,"Door hinge 3.5 inch satin nickel, pack of 3 — bulk pack x2",Hardware,pack,17.37,40
+BLD-1138,"Door hinge 4 inch black, pack of 3 — bulk pack x2",Hardware,pack,20.30,200
+BLD-1139,"Paint roller 9 inch, 3/8 inch nap, pack of 6 — bulk pack x2",Paint,pack,34.16,350
+BLD-1140,"Paint brush 2 inch angled, pack of 12 — bulk pack x2",Paint,pack,40.99,24
+BLD-1141,"Silicone caulk clear 10.1 oz, case of 12 — bulk pack x2",Sealants,pack,89.79,2000
+BLD-1142,"Construction adhesive 10 oz, case of 24 — bulk pack x2",Sealants,pack,134.69,200
+BLD-1143,"PVC elbow 90 degree 1/2 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,11.71,500
+BLD-1144,"PVC tee 1/2 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,14.05,120
+BLD-1145,"PVC elbow 90 degree 3/4 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,17.57,24
+BLD-1146,"PVC tee 3/4 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,21.08,40
+BLD-1147,"PVC elbow 90 degree 1 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,27.33,800
+BLD-1148,"PVC tee 1 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,32.79,200
+BLD-1149,"PVC elbow 90 degree 2 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,62.46,800
+BLD-1150,"PVC tee 2 inch schedule 40, bag of 10 — bulk pack x2",Plumbing,pack,74.96,60
+BLD-1151,Lumber 2x4 x 8' SPF #2 kiln dried — bulk pack x4,Lumber,pack,15.61,60
+BLD-1152,Lumber 2x4 x 10' SPF #2 kiln dried — bulk pack x4,Lumber,pack,19.50,350
+BLD-1153,Lumber 2x4 x 12' SPF #2 kiln dried — bulk pack x4,Lumber,pack,23.42,500
+BLD-1154,Lumber 2x4 x 16' SPF #2 kiln dried — bulk pack x4,Lumber,pack,31.23,500
+BLD-1155,Lumber 2x6 x 8' SPF #2 kiln dried — bulk pack x4,Lumber,pack,23.61,12
+BLD-1156,Lumber 2x6 x 10' SPF #2 kiln dried — bulk pack x4,Lumber,pack,29.51,24
+BLD-1157,Lumber 2x6 x 12' SPF #2 kiln dried — bulk pack x4,Lumber,pack,35.41,350
+BLD-1158,Lumber 2x6 x 16' SPF #2 kiln dried — bulk pack x4,Lumber,pack,47.22,12
+BLD-1159,Lumber 2x8 x 8' SPF #2 kiln dried — bulk pack x4,Lumber,pack,32.75,24
+BLD-1160,Lumber 2x8 x 10' SPF #2 kiln dried — bulk pack x4,Lumber,pack,40.94,40
